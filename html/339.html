@@ -19,7 +19,7 @@
         <meta name="DC.Source" content="https://github.com/PatristicTextArchive">
         
         
-        <meta name="DC.Date" cheme="ISO8601-1" content="2026-05-29">
+        <meta name="DC.Date" cheme="ISO8601-1" content="2026-10-21">
         <meta name="DC.Language" scheme="ISO639-1" content="en">
         
         
@@ -83,9 +83,25 @@
             }
         </style>
 
+        <!-- Matomo -->
         <script type="text/javascript">
-            console.log('Matomo web analytics disabled due to env setting')
+            var _paq = window._paq = window._paq || [];
+            
+            // Deaktiviert Cookie-Tracking (wie in deinem Original)
+            console.log('Matomo web analytics without cookie based tracking enabled.');
+            
+            _paq.push(['trackPageView']);
+            _paq.push(['enableLinkTracking']);
+            
+            (function() {
+                var u="https://piwik.bbaw.de/";
+                _paq.push(['setTrackerUrl', u+'matomo.php']);
+                _paq.push(['setSiteId', 67]);
+                var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+                g.type='text/javascript'; g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+            })();
         </script>
+        <noscript><p><img src="https://piwik.bbaw.de/matomo.php?idsite=67&amp;rec=1" style="border:0;" alt="" /></p></noscript>
 
 
     </head>
@@ -254,5 +270,5 @@
     </body>
 
     
-    <script src="/js/app.js?v=1780069317"></script>
+    <script src="/js/app.js?v=1792592196"></script>
 </html>

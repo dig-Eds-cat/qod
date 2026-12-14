@@ -40,6 +40,192 @@
         // e.g. $j('#div_id').stuff instead of $('#div_id').stuff
         var $j = jQuery.noConflict();
         
+function resolveHashAliases(hashValue) {
+  var candidates = [hashValue];
+  var links;
+  var i;
+  var localPart;
+  var dataBook;
+  var bookPrefix;
+
+  if (hashValue.indexOf('eKGWB/') === 0) {
+    localPart = hashValue.substring('eKGWB/'.length);
+    links = document.getElementsByTagName('a');
+
+    for (i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('data-link') === '#' + hashValue) {
+        dataBook = links[i].getAttribute('data-book');
+        if (!dataBook) {
+          continue;
+        }
+
+        bookPrefix = dataBook.charAt(0) === '#' ? dataBook.substring(1) : dataBook;
+        if (bookPrefix.indexOf('eKGWB/') !== 0) {
+          continue;
+        }
+
+        if (localPart.indexOf(bookPrefix.substring('eKGWB/'.length) + '-') !== 0) {
+          candidates.push(bookPrefix + '-' + localPart);
+        }
+      }
+    }
+  }
+
+  return candidates;
+}
+
+function findByIdOrName(targetValue) {
+  var byId = document.getElementById(targetValue);
+  var byName;
+
+  if (byId) {
+    return byId;
+  }
+
+  byName = document.getElementsByName(targetValue);
+  if (byName && byName.length > 0) {
+    return byName[0];
+  }
+
+  return null;
+}
+
+function findBySuffix(localPart) {
+  var suffixPattern = new RegExp('(?:-|/)' + localPart.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$');
+  var allNodes = document.getElementsByTagName('*');
+  var i;
+  var value;
+  var nameValue;
+
+  for (i = 0; i < allNodes.length; i++) {
+    value = allNodes[i].id;
+    if (value && suffixPattern.test(value)) {
+      return allNodes[i];
+    }
+
+    nameValue = allNodes[i].getAttribute('name');
+    if (nameValue && suffixPattern.test(nameValue)) {
+      return allNodes[i];
+    }
+  }
+
+  return null;
+}
+
+function findHashTarget(anchorValue) {
+  var candidates = resolveHashAliases(anchorValue);
+  var i;
+  var localPart;
+  var found;
+
+  for (i = 0; i < candidates.length; i++) {
+    found = findByIdOrName(candidates[i]);
+    if (found) {
+      return found;
+    }
+  }
+
+  if (anchorValue.indexOf('eKGWB/') === 0) {
+    localPart = anchorValue.substring('eKGWB/'.length);
+    if (localPart) {
+      found = findBySuffix(localPart);
+      if (found) {
+        return found;
+      }
+    }
+  }
+
+  return null;
+}
+
+function scrollToCurrentHash(hashValue, attempt) {
+  var hashValue;
+  var target;
+  var visore;
+  var targetTop;
+  var node;
+
+  if (typeof attempt === 'undefined') {
+    attempt = 0;
+  }
+
+  if (typeof hashValue === 'undefined' || hashValue === null) {
+    hashValue = window.currentAnchor || window.location.hash;
+  }
+
+  if (!hashValue) {
+    return;
+  }
+
+  hashValue = decodeURIComponent(hashValue.substring(0, 1) === '#' ? hashValue.substring(1) : hashValue);
+  target = findHashTarget(hashValue);
+
+  if (!target) {
+    if (attempt < 10) {
+      setTimeout(function() {
+        scrollToCurrentHash(hashValue, attempt + 1);
+      }, 80);
+    }
+    return;
+  }
+
+  visore = document.getElementById('visore');
+  if (visore && visore.contains(target)) {
+    targetTop = 0;
+    node = target;
+    while (node && node !== visore) {
+      targetTop += node.offsetTop;
+      node = node.offsetParent;
+    }
+    visore.scrollTop = Math.max(targetTop - 15, 0);
+    return;
+  }
+
+  target.scrollIntoView(true);
+}
+
+function normalizeCurrentHashUrl(hashValue) {
+  var normalizedPath;
+
+  if (!hashValue) {
+    return;
+  }
+
+  hashValue = decodeURIComponent(hashValue.substring(0, 1) === '#' ? hashValue.substring(1) : hashValue);
+  if (hashValue.indexOf('eKGWB/') !== 0) {
+    return;
+  }
+
+  normalizedPath = '/' + hashValue;
+  if (window.location.pathname === normalizedPath) {
+    return;
+  }
+
+  if (window.history && typeof window.history.replaceState === 'function') {
+    window.history.replaceState(null, document.title, normalizedPath);
+  }
+}
+
+$j(function() {
+  if (window.location.hash) {
+    window.currentAnchor = window.location.hash;
+  } else if (window.location.pathname.indexOf('/eKGWB/') === 0 && window.location.pathname.length > '/eKGWB/'.length) {
+    window.currentAnchor = '#' + window.location.pathname.substring(1);
+  } else {
+    window.currentAnchor = '';
+  }
+});
+
+$j(window).on('load', function() {
+  var initialAnchor = window.currentAnchor || window.location.hash;
+  scrollToCurrentHash(initialAnchor, 0);
+  normalizeCurrentHashUrl(initialAnchor);
+});
+
+$j(window).on('hashchange', function() {
+  window.currentAnchor = window.location.hash || window.currentAnchor || '';
+  scrollToCurrentHash(window.currentAnchor, 0);
+});
      //]]>
       </script>
 
@@ -124,11 +310,21 @@
 
     _gaq.push(['_trackPageview', datalink]);
 
-    // we save the current location hash
-    var old_location = window.location.hash;
+    // we save the current logical anchor, independent from the visible URL
+    var old_location = window.currentAnchor || window.location.hash;
+    var target_anchor = datalink;
+    var normalized_target_url = null;
 
-    // and change it with the new one 
-    window.location.href = datalink;
+    if (target_anchor && target_anchor.charAt(0) === '#') {
+      normalized_target_url = '/' + target_anchor.substring(1);
+    }
+
+    window.currentAnchor = target_anchor;
+    scrollToCurrentHash(target_anchor, 0);
+
+    if (normalized_target_url && window.history && typeof window.history.replaceState === 'function') {
+      window.history.replaceState(null, document.title, normalized_target_url);
+    }
 
     // now we do some reasonning, first we set some vars
     var old_location_array = $$('a[data-link="'+old_location+'"]');
@@ -171,6 +367,7 @@
 
           // we call this function which will set-up the pop-ups code
           configurePopUp();
+          scrollToCurrentHash(target_anchor, 0);
           stopLoading();
 
           $j('#visore').change();
@@ -263,6 +460,8 @@
           console.log('testxt', $j(menu_item).offset().top);
           $j('#scroll').animate({ scrollTop: $j(menu_item).offset().top - $j('.critical_edition_menu_widget').offset().top}, {queue: false});
       }
+
+      scrollToCurrentHash(target_anchor, 0);
  
     return false;
   }.bind(this)
@@ -379,11 +578,11 @@
         <tr>
           
           <td align="center" id="footer_table_center">
-            <a href="/doc/en/institutions">CNRS</a> |
-            <a href="/doc/en/institutions">European Commission</a> |
-            <a href="/doc/en/institutions">Klassik Stiftung Weimar</a> |
-            <a href="/doc/en/institutions">Humboldt Stiftung</a> |
-            <a href="/doc/en/institutions">DFG</a> |
+            <a href="https://doc.nietzschesource.org/en/institutions">CNRS</a> |
+            <a href="https://doc.nietzschesource.org/en/institutions">European Commission</a> |
+            <a href="https://doc.nietzschesource.org/en/institutions">Klassik Stiftung Weimar</a> |
+            <a href="https://doc.nietzschesource.org/en/institutions">Humboldt Stiftung</a> |
+            <a href="https://doc.nietzschesource.org/en/institutions">DFG</a> |
             General Editor:
             <a href="http://www.diorio.info/" target="_blank">Paolo D'Iorio</a>
           </td>
@@ -412,4 +611,3 @@
 
     </body>
 </html>    
-

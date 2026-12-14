@@ -22,7 +22,7 @@
     <meta name="DC.Language" content="en"/>
     <meta name="DC.Identifier" content="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/home"/>
     <meta name="DC.Date.Created" content="Aug 14, 2020"/>
-    <meta name="DC.Date.Modified" content="Apr 28, 2026"/>
+    <meta name="DC.Date.Modified" content="Nov 17, 2026"/>
     
 
 <meta property="og:title" content="Research Guides: African American Women Writers of the 19th Century: Home">
@@ -38,12 +38,14 @@
 
 <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"/>
+
 <link rel="stylesheet" type="text/css" href="https://static-assets-us.libguides.com/web/slick-1.8.1/slick/slick.css">
 <link rel="stylesheet" type="text/css" href="https://static-assets-us.libguides.com/web/slick-1.8.1/slick/slick-theme.css">
 
-    <link rel="stylesheet" href="https://static-assets-us.libguides.com/web/css3.27.3/lg-public.min.css" />
-
-<script type="text/javascript" src="https://static-assets-us.libguides.com/web/jquery/js/1.12.4_jquery.min.js"></script>
+    <link rel="stylesheet" href="https://static-assets-us.libguides.com/web/css3.31.6/lg-public-bs535.min.css"/>
+<link rel="stylesheet" href="/lookfeel.css">
+<script type="text/javascript" src="https://static-assets-us.libguides.com/web/jquery/js/jquery-3.7.1.min.js"></script>
 <script>
     jQuery(document).ready(function () {
                         var s_lg_guide_name = jQuery('#s-lg-guide-name');
@@ -53,31 +55,6 @@
             }
         }
     });
-
-    function handleGuideMenuEscapeKey(e) {
-        if (e.key !== 'Escape') return;
-
-        const activeEl = document.activeElement;
-        if (!activeEl) return;
-
-        const menu = activeEl.closest('.s-lg-subtab-ul.dropdown-menu');
-        if (!menu) return;
-
-        e.preventDefault();
-        e.stopImmediatePropagation();
-
-        const dropdown = menu.closest('.dropdown');
-        if (!dropdown) return;
-
-        const trigger = dropdown.querySelector('.s-lg-tab-drop.dropdown-toggle');
-        menu.classList.remove('show');
-        if (trigger) {
-            trigger.setAttribute('aria-expanded', 'false');
-            trigger.focus();
-        }
-    }
-
-    document.addEventListener('keydown', handleGuideMenuEscapeKey, true);
 </script>
 
     <script src="//code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
@@ -86,8 +63,8 @@
         document.write('<script src="https://static-assets-us.libguides.com/web/jquery/js/jquery-ui.min.js?2691">\x3C/script>');
     </script>
 
-    <script type="text/javascript" src="https://static-assets-us.libguides.com/web/js3.27.3/lg-public.min.js"></script>
-<style>/** bs3/bootstrap_tab_box_css.twig **/
+    <script type="text/javascript" src="https://static-assets-us.libguides.com/web/js3.31.6/lg-public-bs535.min.js"></script>
+<style>/** bs5/bootstrap_tab_box_css.twig **/
 
                                 
 #s-lg-tabs-container .nav-tabs > li > a,
@@ -98,8 +75,8 @@
              -webkit-border-radius: 4px 4px 0 0;
              -moz-border-radius: 4px 4px 0 0;
              border-radius: 4px 4px 0 0;
-    background-color: #abad23;
-    color: #ffffff;
+    background-color: #ffffff;
+    color: #4c4184;
     font-weight: bold;
     padding: 4px 15px;
 }
@@ -147,6 +124,10 @@
     cursor: default;
     background-color: #c4622d;
     border-bottom-color: transparent;
+}
+
+#s-lg-tabs-container .dropdown-item.active {
+    background-color: #c4622d;
 }
 
 #s-lg-tabs-container .nav-tabs > .active > a:hover,
@@ -210,6 +191,7 @@
 .nav-tabs > li > a.s-lg-tab-top-link,
 .nav-tabs > li > button.s-lg-tab-top-link {
     margin-right: 0px;
+    margin-bottom: 0px;
 }
 
 #s-lg-tabs-container .nav-pills > li > a.s-lg-tab-drop,
@@ -217,7 +199,6 @@
     border-radius: 0 4px 0 0;
     padding: 4px 8px 4px 8px;
     border-left: 1px solid transparent;
-    position: absolute;
     right: 0;
 }
 
@@ -264,51 +245,290 @@
     border-radius: 0;
 }
 
+.s-lib-box .s-lib-box-title button {
+            background-color: #4c4184;
+        color: #ffffff;
+}
+
 .s-lib-box .s-lg-box-footer {
     border-radius: 0;
 }
 
-/** !bs3/bootstrap_tab_box_css.twig **/
+/** !bs5/bootstrap_tab_box_css.twig **/
 </style><style>
+.s-lib-footer {
+ border-top: none;
+background-color: #fff;
+}
+
+.az-subject-specialist-details {
+display: none;
+}
+
+/*AZ SEARCH BAR*/
+
+/*increase font size in search filters search selections and search dropdown fields*/
+
+.s-lg-az-search::placeholder, .select2-container--bootstrap5 .select2-search.select2-search--inline .select2-search__field::placeholder, .select2-selection__choice__display, .select2-container--open, .select2-container, ul.select2-results__option, ul.select2-results__options, #col-search input {
+font-size: 14px !important;
+}
+
+/*Restores the border.*/
+
+.navbar-default {
+border: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color-translucent)!important;
+}
+
+/*Reduces the huge padding on the search bar.*/
+
+#s-lg-az-filters {
+padding-bottom: .875rem;
+padding-right: .875rem
+}
+
+#s-lg-az-filter-cols>.pt-3 {
+padding-top: .5rem!important
+}
+
+/*Reduces padding in the row of search boxes. The <div> specification is necessary to overwrite the defaults.*/
+
+#s-lg-az-filter-cols div.row {
+padding: .5rem 0
+}
+
+/*Enlarges the keyword search to provide more space for typing. Keeps text from overlapping the inset shadow.*/
+
+#col-search .justify-content-start {
+width: 100%;
+height: 100%
+}
+
+.s-lg-az-search {
+width: 100%;
+height: 100%;
+}
+
+/*Adjusts comboboxes to be on the same line as the keyword input. Adds consistent pointer.*/
+
+.select2-search__field {
+height: 14px!important;
+cursor: pointer
+}
+
+/*Adjusts the selections to maintain consistent vertical placement.*/
+
+.select2-selection__choice {
+margin: 0 .25rem 0 0!important;
+-ms-transform: translateY(3px);
+-o-transform: translateY(3px);
+-moz-transform: translateY(3px);
+-webkit-transform: translateY(3px);
+transform: translateY(3px)
+}
+
+
+/*Tightens the dropdowns in the AZ comboboxes.*/
+
+.select2-results__option {
+padding: .25rem 1.25rem!important
+}
+
+/*Decreases the size of the "recommended databases" link and keeps it in sans-serif on mobile.*/
+
+.recommended-list {
+
+font: .9rem 'Helvetica', 'arial', sans-serif
+}
+
+/*Normalizes the cursor on the mobile filter edit button and the comboboxes.*/
+
+#az-mobile-filter-edit {
+cursor: pointer
+}
+
+/*MEDIA QUERIES*/
+/*xs*/
+
+@media (max-width:575.98px) {
+/*Improves appearance of "recommended databases" link on mobile by hiding initial space. Adjust if you change the font.*/
+
+.d-lg-none .mb-4:has(.recommended-list) {
+text-indent: -.268rem
+}
+}
+
+/*md and smaller*/
+
+@media (max-width:991.98px) {
+
+/*Forces search text input to the same height as the comboboxes. May need changed if you change the font.*/
+
+.s-lg-az-search {
+min-height: 52.8px
+}
+
+
+/*Adds thicker border to dropdown for visibility.*/
+
+.select2-dropdown {
+border: 2px var(--bs-border-style) var(--bs-border-color-translucent)!important
+}
+.select2-dropdown--below {
+border-top: none!important;
+}
+.select2-dropdown--above {
+border-bottom: none!important;
+}
+
+
+/*Increases font size in the dropdown.*/
+
+ul.select2-results__option, ul.select2-results__options {
+font-size: .85rem!important
+}
+}
+
+/*lg and larger*/
+
+@media (min-width:992px) {
+/*Enlarges comboboxes to match the keyword search and adds padding after the icon.*/
+
+.select2 {
+height: 100%!important;
+width: 100%!important;
+}
+
+.select2-selection {
+padding-left: .75rem;
+padding-right: 1.2rem
+}
+}
+
+/*Sets z-index to hide dropdown shadows behind AZ search bar comboboxes.*/
+
+.select2 {
+background-color: #fefffe;
+z-index: 1052
+}
+
+/*Tightens the dropdowns in the AZ comboboxes. Adds border for visibility.*/
+
+.select2-dropdown {
+border: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color-translucent)!important;
+}
+
+.select2-dropdown--below {
+padding: 0 0 .75rem!important;
+border-top: none!important
+}
+
+.select2-dropdown--above {
+padding: .75rem 0 0!important;
+border-bottom: none!important
+}
+
+/*Adjusts the AZ filter chips and adds animation.*/
+.az-filter-chip {
+  padding-right: 8px;
+}
+.az-filter-chip>a {
+  cursor: pointer;
+  background-color: #fefffe;
+  border-radius: 50%;
+  -webkit-transition: -webkit-filter .15s ease-in-out, background-color .15s ease-in-out;
+       -o-transition: filter .15s ease-in-out, background-color .15s ease-in-out;
+          transition: filter .15s ease-in-out, background-color .15s ease-in-out;
+}
+.az-filter-chip>a:is(:hover, :focus-visible) {
+  -webkit-filter: invert(1);
+          filter: invert(1);
+}
+.az-filter-chip>a:active {
+  -webkit-filter: invert(1);
+          filter: invert(1);
+  background-color: #29e7cd;
+}
+
+/*md and larger*/
+@media (min-width:768px) {
+  /*Restores the "close" button to the AZ filter chips.*/
+  .az-filter-chip>a {
+    display: -webkit-inline-box!important;
+    display: -ms-inline-flexbox!important;
+    display: inline-flex!important;
+    height: .9rem;
+    width: .9rem;
+    margin-left: .5rem;
+    -webkit-transform: translateY(15%);
+        -ms-transform: translateY(15%);
+            transform: translateY(15%);
+  }
+}
+
+
+/*increase font size*/
 body {
-  font-size: 16px;
+   font-size: 16px!important;
   padding-left: 0;
   padding-right: 0;
 }
 
-#s-lib-admin-bc .breadcrumb, #s-lib-bc .breadcrumb {
-    margin: 24px 0 16px;
+/*adjusting staff profile boxes*/
+.s-lib-featured-profile-name {
+text-align: left;
+color: #0069bf;
+font-weight: 550;
 }
 
-#s-lib-public-main{
-padding-top: 0px !important;
+/*adjusting sidebar headings*/
+.s-lib-public-side-header h2 {
+color: #CE0E2D;
+font-size: 18px;
+font-weight: 300;
+border-bottom-color: #CE0E2D;
 }
 
-.s-lib-main{
-padding-top: 16px !important;
+/*adjusting breadcrumb appearance*/
+.breadcrumb-item>a {
+font-size: 14px;
+color: #0069bf;
+text-decoration: none;
 }
 
-#s-lg-widget-1525444488508 {
-line-height: 2;
+#s-lib-bc-page {
+font-size: 14px!important;
+color: #CE0E2D!important;
+font-weight: 700;
 }
 
-.pad-top-sm{
-padding-bottom: 1rem;
+#s-lib-bc .breadcrumb {
+font-size: 14px;
 }
 
+/*adjusting subject boxes*/
+#s-lg-index-list .accordion-button {
+background-color: #F5F5F5!important;
+color: #0071CE;
+}
+
+/*adjusting navigation bar*/
+.nav .s-lg-index-nav-btn>button {
+font-size: 16px;
+color: #6E2B2D;
+}
+
+.nav-pills>li.active>button, .nav-pills>li.active>button:focus, .nav-pills>li.active>button:hover {
+background-color: #ce0e2d;
+font-weight: 600;
+}
+
+/*increase size of guide description*/
  #s-lg-guide-description {
   font-size: 21px;
   line-height: 7px;
 }
 
-#s-lib-admin-bc .breadcrumb, #s-lib-bc .breadcrumb {
-    margin: 16px 0 16px;
-    font-weight: 700;
-    font-size: 14px;
-    padding: 0;
-    background-color: transparent;
-}
-
+/*increase size of guide title*/
 #s-lg-guide-header-info h1, .s-lib-header h1 {
     margin-top: 16px;
     margin-bottom: 16px;
@@ -316,35 +536,9 @@ padding-bottom: 1rem;
 text-transform: titlecase;
 }
 
-#s-lib-admin-bc .breadcrumb>.active, #s-lib-bc .breadcrumb>.active {
-    color: #d40201;
-}
 
-.s-lib-main {
-    padding-top: 32px;
-    padding-bottom: 10px;
-}
 
-p a, td a {
-    text-decoration: underline;
-}
-
-#s-lg-tabs-container .nav-tabs > li > a, #s-lg-tabs-container .nav-tabs > li > button, #s-lg-tabs-container .nav-pills > li > a, #s-lg-tabs-container .nav-pills > li > button {
-   border: 1px solid #54514a;
-   background-color: transparent;
-   color: #000;
-   font-weight: 100;
-}
-
-#s-lg-guide-tabs-title-bar {
-    border-top: 1px solid transparent;
-}
-
-.s-lib-main {
-    padding-top: 16px;
-    padding-bottom: 10px;
-}
-
+/*increases box title size*/
 .s-lib-box .s-lib-box-title {
     font-weight: 100;
     padding: 8px 8px;
@@ -354,141 +548,122 @@ p a, td a {
     margin-top: 0;
 }
 
-#s-lg-guide-search-box {
-    width: 100%;
-    margin-left: 0px;
-    margin-bottom: 24px;
-    height: 40px;
-}
-
-.input-group-sm>.form-control, .input-group-sm>.input-group-addon, .input-group-sm>.input-group-btn>.btn {
-   font-size: 16px;
-   height: 40px;
-}
-
-.s-lib-footer {
-    font-size: .9em;
-    padding-bottom: 5px;
-    border-top: 1px solid #bbb;
-    background-color: #f5f5f5;
-    width: 100%;
-}
-
-#s-lg-tabs-container .nav-tabs {
-font-size: 14px;
-}
-
-.s-lib-footer {
+/*change button appearance in sidebar*/
+.btn-info {
 background-color: #fff;
+border-color: #ce0e2d;
+color: #ce0e2d!important;
 }
 
-div #s-lg-guide-tabs {
-border-bottom: 1px solid #000
+.btn-info:hover {
+ background-color: #fff;
+  color: #0071CE!important;
 }
 
-/*
-#s-lg-tabs-container .nav-tabs > .active > a, #s-lg-tabs-container .nav-tabs > .active > button, #s-lg-tabs-container .nav-pills > .active > a, #s-lg-tabs-container .nav-pills > .active > button {
-background-color: #000;
+.btn-info:focus {
+background-color: #fff;
+  color: #0071CE!important;
 }
 
-#s-lg-tabs-container .nav-tabs > li > a:hover, #s-lg-tabs-container .nav-tabs > li > button:hover, #s-lg-tabs-container .nav-pills > li > a:hover, #s-lg-tabs-container .nav-pills > li > button:hover {
-background-color: #000;
-}*/
-
-.s-lib-profile-name {
-font-size: 16px;
-font-weight: 300;
+/*add padding to guide count badge*/
+.badge {
+margin: 2px;
+background-color: #333;
 }
+
+/*adjust appearance of subject page and experts section*/
+.alert-info {
+    background-color: #EBF7FF;
+    border-color: #0071ce;
+}
+
+/*removes shadow on profile images*/
 .s-lib-profile-image img {
 box-shadow: none;
 }
-.s-lib-main {
-padding-top: 24px;
-}
 
+/*decreases shadow on content boxes*/
 .s-lib-box {
     box-shadow: 0 4px 4px -4px #d7d4d0;
 }
 
-.btn-default {
-    color: #fff;
-    background-color: #337ab7;
-    border-color: #ccc;
+
+/*adjusts box headings on search page*/
+.s-lib-box-std .s-lib-box-title {
+background-image: none;
 }
 
-.s-lg-small, .s-lib-debug, .s-lib-small {
-    font-size: 14px;
+/*adjusts top navigation bar on profiles page*/
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+background-color: #ce0e2d;
+font-weight: 600;
 }
 
-// focus styling
-
-.btn:focus{box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;}
-
-div.active:focus{/*outline:dotted 1px #000*/
-border: .1875em; solid #135772;
-  outline: 0;
-box-shadow: 1px 1px 1px 1px #135772;}
-
-a:focus{box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;}
-
-#s-lg-tabs-container .nav-tabs > li > a:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
+.nav-link {
+font-size: 16px;
+color: #6E2B2D;
 }
 
-panel-heading:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
+/*removes profile count from top navigation bar*/
+#s-lg-er-count-btn, #s-lg-profile-count-btn, #s-lg-srch-btn {
+display: none;
 }
 
-.btn:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
+.s-srch-result:nth-child(even) {
+background: #EBEBEB;
 }
 
-.s-lib-featured-profile-name:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
+/*adjusts go button on subject search page*/
+.s-lg-btn-api-drop {
+background-color: #fff;
+border-color: #ce0e2d;
+color: #ce0e2d!important;
 }
 
-.form-control:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
-}
-s-lib-profile-name:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
-}
-
-.ytp-title:focus, ytp-chrome-top-buttons:focus, ytp-large-play-button:focus{
-box-shadow: 1px 1px 1px 1px #135772; -webkit-outline-color: #135772; -moz-outline-color: #135772; -ms-outline-color: #135772; -o-outline-color: #135772; outline-color: #135772; outline-style: solid; outline-width: .1875em;
+.s-lg-btn-api-drop:hover {
+ background-color: #fff;
+  color: #0071CE!important;
+border-color: #0071CE;
 }
 
-//hover states
-
-s-lg-index-subject-btn:hover {
-background: #333;
+.s-lg-btn-api-drop:focus {
+background-color: #fff;
+  color: #0071CE!important;
+border-color: #0071CE;
 }
 
-.btn-info{
-background-color:#337ab7;
-border:none;
-}
-.s-lib-featured-profile-name {
-    line-height: 1.25;
-    text-align: left;
-    margin-top: 10px;
-    font-weight: 400;
-    color: inherit;
+/*adjusts box headings on search page*/
+.s-lib-box-std .s-lib-box-title {
+background-color: #CE0E2D;
+color: #fff;
+font-weight: 700;
 }
 
-/*A-Z List Enlarge Font*/
-#s-lg-az-results .s-lg-az-result-title {
-    font-size: 16px;}
-#s-lg-az-results {font-size: 16px;}
-.s-lg-az-result-title {
-    font-size: 16px;}
+.s-srch-result-date {
+display: none;
+}
+
+
+</style>
+<style>
+.s-lib-box-std .s-lib-box-title {
+background-color: #4c4184;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a, #s-lg-tabs-container .nav-tabs > li > button, #s-lg-tabs-container .nav-pills > li > a, #s-lg-tabs-container .nav-pills > li > button {
+   border: 1px solid #4c4184;
+}
+
+.s-lib-profile-email .label-info {
+background-color: #4c4184;
+}
 
 </style><script>
     var springStats = springStats || {};
     springStats.saConfig = springStats.saConfig || {
         site_id: 11276,
         tracking_parameters: {"_st_guide_id":1068312,"_st_page_id":7774818,"_st_site_id":11276},
-        tracking_server_host: "libguides-proc.springyaws.com"
+        tracking_server_host: "libguides.nypl.org"
     };
 </script>
 <script  src="https://static-assets-us.libguides.com/web/js/sa.min.js?3116"></script>
@@ -515,7 +690,7 @@ border:none;
             // Enable tooltips.
             jQuery(function () {
                 try {
-                    springSpace.UI.initPopOvers(false);
+                    springSpace.UI.initPopOvers(true);
                     jQuery(".az-bs-tooltip").tooltip();
                 } catch (e) { }
             });
@@ -534,22 +709,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager --><!-- END: Analytics code -->
     </head>
 <body class="s-lg-guide-body">
-
 <a id="s-lg-public-skiplink" class="alert-info" href="#s-lg-guide-main">Skip to Main Content</a>
 
-<!-- Google Tag Manager (noscript) -->
+<header>
+    <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-RKWC"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 <script type="text/javascript" src="https://header.nypl.org/dgx-header.min.js?urls=absolute" async></script>
+</header>
 
 <div id="s-lg-guide-header" class="container s-lib-header s-lib-side-borders">
     <nav id="s-lib-bc" aria-label="breadcrumb">
         <ol id="s-lib-bc-list" class="breadcrumb"><li id="s-lib-bc-customer" class="breadcrumb-item"><a href="http://www.nypl.org">The New York Public Library</a></li><li id="s-lib-bc-site" class="breadcrumb-item"><a href="https://libguides.nypl.org/">Research Guides</a></li><li id="s-lib-bc-group" class="breadcrumb-item"><a href="https://libguides.nypl.org/nyplschomburg">Schomburg Center for Research in Black Culture</a></li><li id="s-lib-bc-guide" class="breadcrumb-item"><a href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century">African American Women Writers of the 19th Century</a></li><li id="s-lib-bc-page" class="active breadcrumb-item">Home</li></ol>
     </nav>
-
-    <div class="pull-right">
+    <div class="float-end">
         <div id="s-lg-guide-header-search">
             
 <div id="s-lg-guide-search-box">
@@ -563,22 +738,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 maxlength="260" 
                 placeholder="Search this Guide">
                 
-            <label class="sr-only" for="s-lg-guide-search-terms">Search this Guide</label>
+            <label class="visually-hidden" for="s-lg-guide-search-terms">
+                Search this Guide
+            </label>
 
                             <input type="hidden" name="guide_id" value="1068312">
             
             
-            <span class="input-group-btn">
-                <button class="btn btn-default" type="submit">
-                    Search
-                </button>
-            </span>
+            <button class="btn btn-outline-secondary border" type="submit">
+                Search
+            </button>
         </div>
     </form>
 </div>
 
         </div>
-        
     </div>
 
     <div id="s-lg-guide-header-info">
@@ -589,14 +763,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 </div>
 
-<div id="s-lg-tabs-container" class="container s-lib-side-borders pad-top-med">
+<div id="s-lg-tabs-container" class="container s-lib-side-borders pt-3">
     <div id="s-lg-guide-tabs" class="tabs" role="navigation" aria-label="Guide Pages">
                     <ul class="nav nav-tabs split-button-nav">
                 
+    
 
 
-    <li class="active">
-        <a title="" class="active" 
+    <li class="nav-item me-1 active text-wrap">
+        <a title="" class="nav-link active" 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/home" 
             
             
@@ -607,10 +782,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/alphabetical-full-list" 
             
             
@@ -621,10 +797,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/autobiographies" 
             
             
@@ -635,10 +812,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/biographies" 
             
             
@@ -649,10 +827,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/essays" 
             
             
@@ -663,10 +842,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/fiction" 
             
             
@@ -677,10 +857,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/poetry" 
             
             
@@ -691,10 +872,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
     </li>
 
+    
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/mla-citations" 
             
             
@@ -707,8 +889,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         
 
-                        <li class="dropdown clearfix">
-            <a title="" class="s-lg-tab-top-link  pull-left"
+
+            
+                <li class="nav-item me-1 dropdown clearfix text-wrap d-inline-flex dropdown">
+            <a title="" class="nav-link s-lg-tab-top-link  float-start"
                href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/biographical-resources"
                 
                 
@@ -716,12 +900,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <span>Biographical Resources</span>
                 
             </a>
-            <a role="button" class="s-lg-tab-drop dropdown-toggle" data-toggle="dropdown"
+            <a role="button" class="s-lg-tab-drop dropdown-toggle"
+               data-bs-toggle="dropdown"
                href="javascript:void(0);" aria-haspopup="true" aria-expanded="false">
-                <span class="caret"></span><span class="sr-only">Toggle Dropdown</span>
+                <span class="visually-hidden">Toggle Dropdown</span>
             </a>
-            <ul class="s-lg-subtab-ul dropdown-menu"><li class="">
+            <ul class="s-lg-subtab-ul dropdown-menu">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Albert-Broughton"
        style=""
        
@@ -730,8 +917,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Brown-Bush"
        style=""
        
@@ -740,8 +928,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Delaney-Fordham"
        style=""
        
@@ -750,8 +939,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Harper-Jacobs"
        style=""
        
@@ -760,8 +950,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Johnson-Lee"
        style=""
        
@@ -770,8 +961,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Mattison-Plato"
        style=""
        
@@ -780,8 +972,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Prince-Rollin"
        style=""
        
@@ -790,8 +983,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Smith-Taylor"
        style=""
        
@@ -800,8 +994,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/Thompson-Wheatley"
        style=""
        
@@ -809,14 +1004,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         Thompson-Wheatley 
     </a>
     
-</li>
-</ul>
+</li></ul>
         </li>
+    
     
 
 
-    <li class="">
-        <a title="" class="" 
+    <li class="nav-item me-1 text-wrap">
+        <a title="" class="nav-link " 
            href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/related-online-resources" 
             
             
@@ -829,8 +1024,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         
 
-                        <li class="dropdown clearfix">
-            <a title="" class="s-lg-tab-top-link  pull-left"
+
+            
+                <li class="nav-item me-1 dropdown clearfix text-wrap d-inline-flex dropdown">
+            <a title="" class="nav-link s-lg-tab-top-link  float-start"
                href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/related-Schomburg-collections"
                 
                 
@@ -838,12 +1035,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <span>Related Schomburg Collections</span>
                 
             </a>
-            <a role="button" class="s-lg-tab-drop dropdown-toggle" data-toggle="dropdown"
+            <a role="button" class="s-lg-tab-drop dropdown-toggle"
+               data-bs-toggle="dropdown"
                href="javascript:void(0);" aria-haspopup="true" aria-expanded="false">
-                <span class="caret"></span><span class="sr-only">Toggle Dropdown</span>
+                <span class="visually-hidden">Toggle Dropdown</span>
             </a>
-            <ul class="s-lg-subtab-ul dropdown-menu"><li class="">
+            <ul class="s-lg-subtab-ul dropdown-menu">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/art-and-artifacts-division"
        style=""
        
@@ -852,8 +1052,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/JBH-research-and-reference-division"
        style=""
        
@@ -862,8 +1063,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/manuscripts-archives-and-rare-books-division"
        style=""
        
@@ -872,8 +1074,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/moving-image-and-recorded-sound-division"
        style=""
        
@@ -882,8 +1085,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     
 </li>
-<li class="">
+<li class="dropdown-item text-wrap  ">
     <a title=""
+       class="d-block"
        href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/photographs-and-prints-division"
        style=""
        
@@ -891,8 +1095,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         Photographs and Prints Division 
     </a>
     
-</li>
-</ul>
+</li></ul>
         </li>
     
             </ul>
@@ -906,12 +1109,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="row s-lg-row"><div id="s-lg-col-126" class="col-md-12"><div class="s-lg-col-boxes s-lg-box-special"><div id="s-lg-box-wrapper-29859756" class="s-lg-box-wrapper-29859756">
 
 
+
+
     <div id="s-lg-box-25416749-container" class="s-lib-box-container">
         <div id="s-lg-box-25416749" class="s-lib-box s-lib-box-std">
                             <h2 class="s-lib-box-title">
-                    Welcome to the guide for African American Women Writers of the 19th Century
-                                    </h2>
-                        <div id="s-lg-box-collapse-25416749" >
+                                            Welcome to the guide for African American Women Writers of the 19th Century
+                                                            </h2>
+                        <div id="s-lg-box-collapse-25416749"
+                 
+                 >
                 <div class="s-lib-box-content">
                     
                 </div>
@@ -919,15 +1126,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
     </div>
+
 </div></div></div></div><div class="row s-lg-row"><div id="s-lg-col-1" class="col-md-3"><div class="s-lg-col-boxes"><div id="s-lg-box-wrapper-28971094" class="s-lg-box-wrapper-28971094">
+
+
 
 
     <div id="s-lg-box-24682160-container" class="s-lib-box-container">
         <div id="s-lg-box-24682160" class="s-lib-box s-lib-box-std">
                             <h2 class="s-lib-box-title">
-                    About This Guide
-                                    </h2>
-                        <div id="s-lg-box-collapse-24682160" >
+                                            About This Guide
+                                                            </h2>
+                        <div id="s-lg-box-collapse-24682160"
+                 
+                 >
                 <div class="s-lib-box-content">
                     <div id="s-lg-content-56595351" class="  clearfix">
     <p><img alt="" loading="lazy" src="https://libapps.s3.amazonaws.com/accounts/258613/images/AAWW19thcentury2.gif" style="float: left; width: 261px; height: 150px;" /></p>
@@ -959,15 +1171,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
     </div>
+
 </div><div id="s-lg-box-wrapper-31762069" class="s-lg-box-wrapper-31762069">
+
+
 
 
     <div id="s-lg-box-27023042-container" class="s-lib-box-container">
         <div id="s-lg-box-27023042" class="s-lib-box s-lib-box-std">
                             <h2 class="s-lib-box-title">
-                    Contact Us
-                                    </h2>
-                        <div id="s-lg-box-collapse-27023042" >
+                                            Contact Us
+                                                            </h2>
+                        <div id="s-lg-box-collapse-27023042"
+                 
+                 >
                 <div class="s-lib-box-content">
                     <div id="s-lg-content-62620162" class="  clearfix">
     <p style="text-align: center;"><img alt="" loading="lazy" src="https://libapps.s3.amazonaws.com/accounts/144570/images/Schomburg_logo_7583_020718_1_.png" /></p>
@@ -981,15 +1198,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
     </div>
+
 </div></div></div><div id="s-lg-col-2" class="col-md-9"><div class="s-lg-col-boxes"><div id="s-lg-box-wrapper-28971096" class="s-lg-box-wrapper-28971096">
+
+
 
 
     <div id="s-lg-box-24682162-container" class="s-lib-box-container">
         <div id="s-lg-box-24682162" class="s-lib-box s-lib-box-std">
                             <h2 class="s-lib-box-title">
-                    19th Century African American Women Writers by Dr. Howard Dodson
-                                    </h2>
-                        <div id="s-lg-box-collapse-24682162" >
+                                            19th Century African American Women Writers by Dr. Howard Dodson
+                                                            </h2>
+                        <div id="s-lg-box-collapse-24682162"
+                 
+                 >
                 <div class="s-lib-box-content">
                     <div id="s-lg-content-56595352" class="  clearfix">
     <div style="color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small;"><span style="font-size: 20px;"></span><img alt="" loading="lazy" src="https://libapps.s3.amazonaws.com/accounts/258613/images/AAWW19thcentury.jpg" style="border-width: 5px; border-style: solid; float: right; width: 274px; height: 150px; margin: 5px;" /><span style="font-size:20px;"></span></div>
@@ -1019,24 +1241,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
     </div>
+
 </div></div></div></div><div class="row s-lg-row"><div id="s-lg-col-127" class="col-md-12"><div class="s-lg-col-boxes"></div></div></div>
-    <ul id="s-lg-page-prevnext" class="pager s-lib-hide">
-    <li class="previous">
-        
-    </li>
-    <li class="next">
-        <a class="page-link" href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/alphabetical-full-list"><strong>Next:</strong> Alphabetical Full List &gt;&gt;</a>
-    </li>
-</ul>
+    <nav id="s-lg-page-prevnext">
+    <ul class="pagination justify-content-between s-lib-hide">
+        <li class="page-item">
+            
+        </li>
+        <li class="page-item">
+            <a class="page-link" href="https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century/alphabetical-full-list"><strong>Next:</strong> Alphabetical Full List &gt;&gt;</a>
+        </li>
+    </ul>
+</nav>
+
 
 
 </div>
 
 <div id="s-lib-footer-public" class="s-lib-footer footer container s-lib-side-borders">
-    <div id="s-lg-guide-header-meta" class="pad-top-sm pad-left-med clearfix">
+    <div id="s-lg-guide-header-meta" class="pt-2 ps-3 clearfix">
         <ul id="s-lg-guide-header-attributes">
             <li id="s-lg-guide-header-updated" class="s-lg-h-separator">
-                <span class="s-lg-guide-label">Last Updated:</span> <span class="s-lg-text-greyout">Apr 28, 2026 10:34 AM</span>
+                <span class="s-lg-guide-label">Last Updated:</span> <span class="s-lg-text-greyout">Nov 17, 2026 9:40 AM</span>
             </li>
             <li id="s-lg-guide-header-url" class="s-lg-h-separator">
                 <span class="s-lg-guide-label">URL:</span> <span class="s-lg-text-greyout">https://libguides.nypl.org/african-american-women-writers-of-the-19th-Century</span>
@@ -1046,20 +1272,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </li>
         </ul>
 
-        <div id="s-lib-footer-login-link" class="pull-right pad-right-med">
-            <a href="https://nypl-research.libapps.com/libapps/login.php?site_id=11276&target64=L2xpYmd1aWRlcy9hZG1pbl9jLnBocD9nPTEwNjgzMTImcD03Nzc0ODE4">Login to LibApps</a>
+        <div id="s-lib-footer-login-link" class="float-end pe-3">
+            <a href="https://nypl-research.libapps.com/libapps/login.php?site_id=11276&target64=L2xpYmd1aWRlcy9ndWlkZXMvZWRpdC8xMDY4MzEyLzc3NzQ4MTg=">Login to LibApps</a>
         </div>
     </div>
 
-    <div class="pad-bottom-sm clearfix">
-        <div id="s-lg-guide-header-subjects" class="pad-top-sm pad-left-med pad-right-med pull-left">
+    <div class="pb-2 clearfix">
+        <div id="s-lg-guide-header-subjects" class="pt-2 ps-3 pe-3 float-start">
             <span class="s-lg-guide-label">Subjects: </span><span class="s-lg-small bold"><ul class="ul-link-list"><li><a href="https://libguides.nypl.org/sb.php?subject_id=121796" aria-label="African American and African Diaspora Studies Subject">African American and African Diaspora Studies</a></li><li><a href="https://libguides.nypl.org/sb.php?subject_id=136342" aria-label="Language and Literature Subject">Language and Literature</a></li><li><a href="https://libguides.nypl.org/sb.php?subject_id=150257" aria-label="Manuscripts and Rare Books Subject">Manuscripts and Rare Books</a></li><li><a href="https://libguides.nypl.org/sb.php?subject_id=151807" aria-label="Women&#039;s Studies Subject">Women's Studies</a></li></ul></span>
         </div>
-        <div id="s-lg-guide-header-tags" class="pad-top-sm pad-left-med pull-left">
+        <div id="s-lg-guide-header-tags" class="pt-2 ps-3 float-start">
             <span class="s-lg-guide-label">Tags: </span><span class="s-lg-small bold"><ul class="ul-link-list"><li><a href="https://libguides.nypl.org/srch.php?tag=19th+Century&default_lg=1" aria-label="19th Century Tag">19th Century</a></li><li><a href="https://libguides.nypl.org/srch.php?tag=African+American+Women+Writers&default_lg=1" aria-label="African American Women Writers Tag">African American Women Writers</a></li><li><a href="https://libguides.nypl.org/srch.php?tag=Digital+Collections&default_lg=1" aria-label="Digital Collections Tag">Digital Collections</a></li><li><a href="https://libguides.nypl.org/srch.php?tag=Digital+Primary+Sources&default_lg=1" aria-label="Digital Primary Sources Tag">Digital Primary Sources</a></li><li><a href="https://libguides.nypl.org/srch.php?tag=Schomburg+Center&default_lg=1" aria-label="Schomburg Center Tag">Schomburg Center</a></li></ul></span>
         </div>
-        <div id="s-lib-footer-support-link" class="pull-right pad-right-med">
-            <a href="https://octane.nypl.org/get-help/contact-us">Report a problem.</a>
+        <div id="s-lib-footer-support-link" class="float-end pe-3">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdO1w8WX63EdxPh_d3bE04Rtz4Ny2nceOXgnBWC_RsEHvFrJw/viewform">Report a problem.</a>
         </div>
     </div>
 </div>
@@ -1078,7 +1304,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div id="s-lib-alert" title=""><div id="s-lib-alert-content"></div></div>
 
-    
 <!-- Footer -->
 <div id="nypl-footer"></div>
 <script src="https://ds-header.nypl.org/footer.min.js?containerId=nypl-footer" async></script>

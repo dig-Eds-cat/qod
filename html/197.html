@@ -2,7 +2,7 @@
 <head>
 <meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
 
-	<link type="text/css" rel="stylesheet" href="style/style1.css" />
+	<link type="text/css" rel="stylesheet" href="style/style1.css?version=202611221339" />
 	<link type="text/css" rel="stylesheet" href="style/fonts.css?version=5" />
 <style type="text/css" title="currentStyle">
 	@import "style/demo_table.css";
@@ -11,19 +11,6 @@
 </style>
 <!--  <link rel="stylesheet" type="text/css" href="http://ajax.googleapis.com/ajax/libs/jqueryui/1/themes/ui-lightness/jquery-ui.css"/> -->
 
-<!--[if gte IE 5.5]>
-<style type="text/css">
-div#navigation {
-  left: expression( ( ( ignoreMe2 = document.documentElement.scrollLeft ? document.documentElement.scrollLeft : document.body.scrollLeft ) ) + 'px' );
-  top: expression( ( ( ignoreMe = document.documentElement.scrollTop ? document.documentElement.scrollTop : document.body.scrollTop ) ) + 'px' );
-}
-
-div#menu {
-  left: expression( ( ( ignoreMe2 = document.documentElement.scrollLeft ? document.documentElement.scrollLeft : document.body.scrollLeft ) ) + 'px' );
-  top: expression( ( ( ignoreMe = document.documentElement.scrollTop ? document.documentElement.scrollTop : document.body.scrollTop ) ) + 'px' );
-}
-</style>
-<![endif]-->
 <meta name="ROBOTS" content="ALL" />
 <title>Inscriptiones Alborum Amicorum</title>
 
@@ -34,7 +21,7 @@ div#menu {
 
 
 <!-- Autocomplete -->
-<script type="text/javascript" src="js/jquery.autocomplete.js"></script>
+<script type="text/javascript" src="js/jquery.autocomplete.js?version=202611080959"></script>
 <script type="text/javascript">
 
 </script>
@@ -61,7 +48,8 @@ $(document).ready(function() {
 	jQuery(function(){
 	  options = { 
 	  	serviceUrl:'index.php?page=ajax_personal_query', 
-	  	putId:'#person_id'
+	  	putId:'#person_id',
+	  	deferRequestBy: 200
 	  };
 	  a = $('#person_name').autocomplete(options);
 	});
@@ -70,16 +58,30 @@ $(document).ready(function() {
 	jQuery(function(){
 	  options2 = { 
 	  	serviceUrl:'index.php?page=ajax_place_query', 
-	  	putId:'#place_id'
+	  	putId:'#place_id',
+	  	deferRequestBy: 200
 	  };
 	  b = $('#place_name').autocomplete(options2);
+	});
+
+	var optionsEntry, entryAc;
+	jQuery(function(){
+	  if (!$('#entry_jump').length) { return; }
+	  optionsEntry = {
+	  	serviceUrl:'index.php?page=ajax_entry_query',
+	  	putId:'#entry_id',
+	  	minChars: 1,
+	  	width: 160
+	  };
+	  entryAc = $('#entry_jump').autocomplete(optionsEntry);
 	});
 
 	var options3, c;
 	jQuery(function(){
 	  options3 = { 
 	  	serviceUrl:'index.php?page=ajax_personal_query', 
-	  	putId:'#owner_name_id'
+	  	putId:'#owner_name_id',
+	  	deferRequestBy: 200
 	  };
 	  c = $('#owner_name_name').autocomplete(options3);
 	});
@@ -89,7 +91,8 @@ $(document).ready(function() {
 	$.each($('.class_inscriber_name_name'), function(i, val) {
 		opts[i] = {
 	  	serviceUrl:'index.php?page=ajax_personal_query', 
-	  	putId:'#inscriber_name_id'+i
+	  	putId:'#inscriber_name_id'+i,
+	  	deferRequestBy: 200
 		};
 		d[i] = $('#inscriber_name_name'+i).autocomplete(opts[i]);
 	});
@@ -314,19 +317,6 @@ function checkNone(){
 	document.menu_form.elements[9].checked = false;
 }
 </script>
-<script type="text/javascript">
-
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-26484780-1']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
 </head>
 <body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
 
@@ -334,32 +324,25 @@ function checkNone(){
 
 	<div id="menu">
 <!--<img src="file/picture/demo.gif" style="width: 150px"/>-->
-<div id="search_in_progress">A keresés fut, kérem várjon...</div>
-<img id="default_img" src="file/picture/IAA_logo.png"><form name="menu_form" method="post" action="index.php">
-<input id="default_input" type="hidden" name="page" value="home"><div id="menulink"><a href="index.php?page=home"  >Főoldal</a></div><br/>
-<div id="menulink"><a href="index.php?page=about"  >Az adatbázisról</a></div><br/>
-<div id="menulink"><a href="index.php?page=browse"  >Böngészés</a></div><br/>
-<div id="menulink"><a href="index.php?page=search"  >Keresés</a></div><br/>
-<div id="menulink"><a href="index.php?page=indexes"  >Mutatók</a></div><br/>
+<div id="search_in_progress" class="search_in_progress">A keresés fut, kérem várjon...</div>
+<img id="default_img" src="file/picture/IAA_logo.png"><form name="menu_form" method="post" action="index.php">
+<input id="default_input" type="hidden" name="page" value="home"><div id="menulink" class="menulink"><a href="index.php?page=home"  >Főoldal</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=about"  >Az adatbázisról</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=browse"  >Böngészés</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=search"  >Keresés</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=indexes"  >Mutatók</a></div><br/>
 
-<div id="menulink"><a href="index.php?page=links"  >Ajánlott oldalak</a></div><br/>
-<div id="menulink"><a href="index.php?page=home&subpage=&letter=&showlogin=1"  >Munkatársaknak</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=links"  >Ajánlott oldalak</a></div><br/>
+<div id="menulink" class="menulink"><a href="index.php?page=home&subpage=&letter=&showlogin=1"  >Munkatársaknak</a></div><br/>
 
 </form>
 <br/>
-<form name="print_view_form" method="post" action="index.php"><input id="default_submit" type="submit" name="print_view" value="Nyomtatási nézet" onClick=""></form><br/>
+<form name="print_view_form" method="post" action="index.php"><input id="default_submit" class="default_submit" type="submit" name="print_view" value="Nyomtatási nézet" onClick=""></form><br/>
 <a href="index.php?page=home&subpage=&letter=&lang=hu"><img src="file/picture/hu.gif" class="flag"></a>
 <a href="index.php?page=home&subpage=&letter=&lang=en"><img src="file/picture/en.gif" class="flag"></a>
 <a href="index.php?page=home&subpage=&letter=&lang=de"><img src="file/picture/de.gif" class="flag"></a><br/><br/>
 DOI: 10.14232/iaa
 <br/><br/>
-<!-- Begin ShinyStat Free code -->
-<script type="text/javascript" language="JavaScript" src="http://codice.shinystat.com/cgi-bin/getcod.cgi?USER=peterhorvath"></script>
-<noscript>
-<a href="http://www.shinystat.com" target="_top">
-<img src="http://www.shinystat.com/cgi-bin/shinystat.cgi?USER=peterhorvath" alt="Simple counter" border="0" /></a>
-</noscript>
-<!-- End ShinyStat Free code -->
 </div>	<div id="middle_section">
 	﻿﻿﻿﻿
 
@@ -456,6 +439,6 @@ Dob&aacute;k G&eacute;za <br>
 
 
 
-</div>
+</div>
 ﻿</body>
 </html>
