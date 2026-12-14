@@ -81,6 +81,8 @@
         <noscript><img src="https://piwik.bbaw.de/piwik.php?idsite=28&amp;rec=1" style="border:0" alt=""></noscript>
         <meta name="google-site-verification" content="CFybFEFKB-guBQivbjy_Z6-MSID1ZtRJSoBl5oiLwxY">
         <script src="https://ccm.bbaw.de/app.js?apiKey=b190800ef917b88efb57dbc23cc39590f8e1f792536a65fb&domain=9b4c3b4" referrerpolicy="origin"></script>
+        <script type="text/javascript" src="https://edition-humboldt.de/resources/js/MathJax.js"></script>
+        <script type="text/javascript" id="MathJax-script" async="" src="https://edition-humboldt.de/resources/js/mml-chtml.js"></script>
     </head>
     <body id="">
         <div class="outerLayer" id="navbar">
@@ -139,6 +141,7 @@
                             </li>
                             <li><a href="https://edition-humboldt.de/briefe/index.xql?l=de">Briefe</a>
                                 <ul>
+                                    <li><a href="https://edition-humboldt.de/briefe/index.xql?person=H0012520&amp;l=de">Louis Agassiz</a></li>
                                     <li><a href="https://edition-humboldt.de/briefe/index.xql?person=H0005875&amp;l=de">Christian Gottfried Ehrenberg</a></li>
                                     <li><a href="https://edition-humboldt.de/briefe/index.xql?person=H0011992&amp;l=de">Joseph Dalton Hooker</a></li>
                                     <li><a href="https://edition-humboldt.de/briefe/index.xql?person=H0001517&amp;l=de">Carl Sigismund Kunth</a></li>
@@ -161,8 +164,7 @@
                                     <li><a href="https://edition-humboldt.de/about/index.xql?id=H0016212&amp;l=de">Digitale Methodik</a></li>
                                     <li><a href="https://edition-humboldt.de/richtlinien/index.html" target="_blank">Editionsrichtlinien <i class="fa fa-external-link-square"></i></a></li>
                                     <li><a href="https://edition-humboldt.de/about/index.xql?id=H0020382&amp;l=de">Versionen</a></li>
-                                    <li><a href="https://edition-humboldt.de/about/index.xql?id=H0016214&amp;l=de">Berliner DH-Preis 2017</a></li>
-                                    <li><a href="https://edition-humboldt.de/about/index.xql?id=H0000002&amp;l=de">Zur Chronologie</a></li>
+                                    <li><a href="https://edition-humboldt.de/about/index.xql?id=H5573572&amp;l=de">Daten</a></li>
                                     <li><a href="https://edition-humboldt.de/about/index.xql?id=H0002928&amp;l=de">Projektteam</a></li>
                                 </ul>
                             </li>
@@ -193,8 +195,9 @@
                 <div class="grid_16">
                     <div id="edition-title">
                         <h1>edition <br>humboldt <br>digital</h1>
-                        <p class="edited-by">Herausgegeben von der <br>Berlin-Brandenburgischen <br>Akademie der Wissenschaften durch Ottmar Ette</p>
-                        <p class="version"><a href="about/index.xql?id=H0020382&amp;l=de">Version 11 vom 4. Juni 2025</a></p>
+                        <p class="edited-by">Herausgegeben von der <br>Berlin-Brandenburgischen <br>Akademie der
+            Wissenschaften durch Ottmar Ette</p>
+                        <p class="version"><a href="about/index.xql?id=H0020382&amp;l=de">Version 12 vom 9. Juni 2026</a></p>
                     </div>
                     <div id="search-panel">
                         <form id="search" action="https://edition-humboldt.de/suche/index.xql"><input name="q" id="q" value="" placeholder="Suchbegriff" autofocus><select name="type">
@@ -217,70 +220,110 @@
                                 <option disabled style="color: silver">──────────────</option>
                                 <option value="index">Alle Register</option>
                                 <option value="edited-texts">Alle edierten Texte</option></select><input name="l" value="de" type="hidden"><button class="submit" type="submit"><i class="fa fa-search"></i> Suchen</button><br></form>
+                        <div class="hero"><a href="#content" class="scroll-down" aria-label="Nach unten scrollen">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <rect x="2" y="2" width="44" height="44" rx="0" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                                    <path class="chevron" d="M16 20 L24 28 L32 20"></path>
+                                </svg></a></div>
                     </div>
                 </div>
             </header>
         </div>
         <div class="outerLayer" id="content">
             <div class="container_12">
+                <div class="grid_8 row1">
+                    <h3>Humboldts Reisen</h3><a href="chronologie/map.xql?jid=journey2&amp;l=de"><img style="float: left; margin: 0 20px 30px 0; border: 1px solid #e0e0e0" src="resources/images/teaser-journeys.jpg" width="300"></a>
+                    <p style="margin-left: 300px">Zwei interaktive Karten lassen Nutzer:innen Humboldts Reisen den Rhein
+            entlang nach England (1790) und nach Zentralasien (1829) nachverfolgen.
+            Chronologieeinträge geben Auskunft über den Verlauf der Reise, zu vielen Tagen führen
+            Links in die edierten Reisetagebücher. Zusätzlich können historische Karten eingeblendet
+            werden. </p>
+                    <hr class="clear"><span><a class="button" href="chronologie/map.xql?jid=journey2&amp;l=de">Reiseweg nach England 1790</a></span>
+                         
+                        <span><a class="button" href="chronologie/map.xql?jid=journey1&amp;l=de">Reiseweg durch Zentralasien 1829</a></span></div>
+                <div class="grid_4 row1">
+                    <h3>Heute vor 185 Jahren</h3>
+                    <h4>08.12.1841</h4>
+                <p>
+H. besucht <a href="https://edition-humboldt.de/register/personen/detail.xql?id=H0014192&amp;l=de">Meyerbeer</a>.
+</p>
+            <p><a href="https://edition-humboldt.de/chronologie/detail.xql?id=H0014524&amp;l=de"><i class="fa fa-arrow-circle-right"> </i>Zum Eintrag in der Chronologie</a></p>
+                </div>
+                <hr class="clear">
                 <div class="grid_4 row1" id="gallery">
                     <h3>Zeichnungen &amp; Skizzen</h3>
                     <section class="carousel" aria-label="Gallery">
                         <ol class="carousel__viewport">
                             <li id="carousel__slide1" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART/III/00000035.tif&amp;dw=1858&amp;dh=909&amp;ww=0.1445&amp;wh=0.1177&amp;wx=0.7887&amp;wy=0.0866 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr//ART/III/00000020.tif&amp;dw=1826&amp;dh=885&amp;ww=0.4349&amp;wh=0.1274&amp;wx=0.3752&amp;wy=0.7452 "><a href="#carousel__slide9" class="carousel__prev">Go to last slide</a><a href="#carousel__slide2" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/103r&amp;dw=1618&amp;dh=897&amp;ww=0.3587&amp;wh=0.3497&amp;wx=0.0839&amp;wy=0.0652 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/T3_Wissen_von_der_Erde/Essai_de_Pasigraphie/00000015.tif&amp;dw=2187&amp;ww=0.0558&amp;wh=0.0325&amp;wx=0.652&amp;wy=0.5862 "><a href="#carousel__slide9" class="carousel__prev">Go to last slide</a><a href="#carousel__slide2" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide2" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/RSTI/23v.tif&amp;dw=1380&amp;dh=819&amp;ww=0.1028&amp;wh=0.0637&amp;wx=0.3302&amp;wy=0.3165 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART_II-VI/00000232.tif&amp;dw=1018&amp;ww=0.0989&amp;wh=0.0247&amp;wx=0.4319&amp;wy=0.3108 "><a href="#carousel__slide1" class="carousel__prev">Go to last slide</a><a href="#carousel__slide3" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/ART_II-VI/00000050.tif&amp;dw=1858&amp;ww=0.0748&amp;wh=0.0291&amp;wx=0.6299&amp;wy=0.4895 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/45r_1.JPG&amp;dh=180 "><a href="#carousel__slide1" class="carousel__prev">Go to last slide</a><a href="#carousel__slide3" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide3" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/72r&amp;dw=1586&amp;dh=865&amp;ww=0.1746&amp;wh=0.1019&amp;wx=0.6008&amp;wy=0.2645 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/45r_1.JPG&amp;dh=180 "><a href="#carousel__slide2" class="carousel__prev">Go to last slide</a><a href="#carousel__slide4" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART/III/00000186.tif&amp;dw=1826&amp;dh=867&amp;ww=0.2107&amp;wh=0.1224&amp;wx=0.0356&amp;wy=0.4305 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/91v&amp;dw=1586&amp;dh=865&amp;ww=0.1422&amp;wh=0.068&amp;wx=0.6985&amp;wy=0.0277 "><a href="#carousel__slide2" class="carousel__prev">Go to last slide</a><a href="#carousel__slide4" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide4" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/95r_1.JPG&amp;dh=180 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/93v_4.JPG&amp;dh=180 "><a href="#carousel__slide3" class="carousel__prev">Go to last slide</a><a href="#carousel__slide5" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/17v.tif&amp;dw=1586&amp;dh=865&amp;ww=0.1609&amp;wh=0.1098&amp;wx=0.1471&amp;wy=0.55 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/Soemmerring/1796_02_07_4r.jpg&amp;dh=180 "><a href="#carousel__slide3" class="carousel__prev">Go to last slide</a><a href="#carousel__slide5" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide5" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/88v_1.JPG&amp;dh=180 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART/AvH-Parallelismus-der-Schichten/00000019.tif&amp;dw=1826&amp;ww=0.2393&amp;wh=0.1118&amp;wx=0.6955&amp;wy=0.7738 "><a href="#carousel__slide4" class="carousel__prev">Go to last slide</a><a href="#carousel__slide6" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART/III/00000186.tif&amp;dw=1826&amp;dh=867&amp;ww=0.2329&amp;wh=0.1324&amp;wx=0.0326&amp;wy=0.634 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/89v_2.JPG&amp;dh=180 "><a href="#carousel__slide4" class="carousel__prev">Go to last slide</a><a href="#carousel__slide6" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide6" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/ART_II-VI/00000059.tif&amp;dw=1858&amp;ww=0.0323&amp;wh=0.0222&amp;wx=0.4499&amp;wy=0.8995 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/94v_1.JPG&amp;dh=180 "><a href="#carousel__slide5" class="carousel__prev">Go to last slide</a><a href="#carousel__slide7" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/Ehrenberg-Briefwechsel/1848_05_30-vEhrenberg_2&amp;dh=180 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/95v_4.JPG&amp;dh=180 "><a href="#carousel__slide5" class="carousel__prev">Go to last slide</a><a href="#carousel__slide7" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide7" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/71v&amp;dw=1618&amp;dh=897&amp;ww=0.6698&amp;wh=0.2731&amp;wx=0.0853&amp;wy=0.2129 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/Schinkel/2r.jpg&amp;dh=180 "><a href="#carousel__slide6" class="carousel__prev">Go to last slide</a><a href="#carousel__slide8" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART_V/00000137.tif&amp;dw=1826&amp;ww=0.7702&amp;wh=0.1272&amp;wx=0.1652&amp;wy=0.7723 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/94r_2.JPG&amp;dh=180 "><a href="#carousel__slide6" class="carousel__prev">Go to last slide</a><a href="#carousel__slide8" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide8" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/65v&amp;dw=1586&amp;dh=865&amp;ww=0.1647&amp;wh=0.1226&amp;wx=0.6417&amp;wy=0.3825 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/76r&amp;dw=1618&amp;dh=897&amp;ww=0.4016&amp;wh=0.145&amp;wx=0.3382&amp;wy=0.7919 "><a href="#carousel__slide7" class="carousel__prev">Go to last slide</a><a href="#carousel__slide9" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/ARTI/31v_1.JPG&amp;dh=180 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/Zeichnungen/Soemmerring/1796_02_07_4r.jpg&amp;dh=180 "><a href="#carousel__slide7" class="carousel__prev">Go to last slide</a><a href="#carousel__slide9" class="carousel__next">Go to next slide</a></li>
                             <li id="carousel__slide9" tabindex="0" class="carousel__slide">
-                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART_II-VI/00000250.tif&amp;dw=1018&amp;ww=0.1396&amp;wh=0.0242&amp;wx=0.4235&amp;wy=0.6892 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/98v&amp;dw=1618&amp;dh=897&amp;ww=0.1461&amp;wh=0.1064&amp;wx=0.1174&amp;wy=0.6701 "><a href="#carousel__slide8" class="carousel__prev">Go to last slide</a><a href="#carousel__slide1" class="carousel__next">Go to next slide</a></li>
+                                <div class="carousel__snapper"></div><img class="img-gallery" src="https://digilib.bbaw.de/digilib/servlet/Scaler?fn=projects/avhr/ART_II-VI/00000231.tif&amp;dw=1018&amp;ww=0.169&amp;wh=0.0958&amp;wx=0.3468&amp;wy=0.5284 "><img class="img-gallery" src="https://digilib.bbaw.de/digilib/Scaler?fn=projects/avhr/RSTI/74r&amp;dw=1586&amp;dh=865&amp;ww=0.0913&amp;wh=0.0605&amp;wx=0.4196&amp;wy=0.2671 "><a href="#carousel__slide8" class="carousel__prev">Go to last slide</a><a href="#carousel__slide1" class="carousel__next">Go to next slide</a></li>
                         </ol>
                     </section><span><a class="button" href="gallery/index.xql?&amp;l=de">Galerie</a></span></div>
                 <div class="grid_4 row1">
                     <h3>Humboldts Orte</h3><a href="register/orte/map.xql?l=de"><img src="https://edition-humboldt.de/resources/images/home-map-thumb.png" width="265" style="margin-bottom: 10px"></a>
                     <p>Mehr als 4000 Orte weltweit sind im Ortsregister verzeichnet.</p><a class="button" href="register/orte/map.xql?l=de">Weltkarte</a></div>
                 <div class="grid_4 row1">
-                    <h3>Heute vor 197 Jahren</h3>
-                    <h4>27.05.1829</h4>
-                    <p>
-                H. wird zum Ehrenmitglied der Moskauer Universität ernannt. Die Professoren veranstalten ihm zu Ehren ein Festbankett mit
-                    über 70 Teilnehmern. Von Seiten der Gastgeber werden drei Reden gehalten; H. ergreift [...]</p>
-                    <p><a href="https://edition-humboldt.de/chronologie/detail.xql?id=H0020003&amp;l=de"><i class="fa fa-arrow-circle-right"> </i>Zum Eintrag in der Chronologie</a></p>
-                </div>
+                    <h3>Zeitgenossen</h3><a href="register/personen/galerie/index.xql?l=de"><img src="resources/images/teaser-portraitgalerie.png" width="250"></a><span><a class="button" href="register/personen/galerie/index.xql?l=de">Porträtgalerie</a></span></div>
                 <hr class="clear">
                 <div class="grid_4 row1">
                     <h3>Die Amerikanischen Reisetagebücher</h3>
-                    <p>Die Tagebücher der Amerikanischen Reise (1799-1804) sind die Schlüsselquelle zum Verständnis von Humboldts Reisewerk und Grundlage zur Aufarbeitung seines wissenschaftlichen Erbes. Die rund 3500 Seiten verbinden Beschreibungen des Reiseverlaufs mit Messergebnissen, literarischen Miniaturen, wissenschaftlichen Essays, Zeichnungen und Skizzen.</p><a class="button" href="reisetagebuecher/index.xql?id=H0018396&amp;l=de">Weitere Informationen</a></div>
+                    <p>Die Tagebücher der Amerikanischen Reise (1799-1804) sind die
+            Schlüsselquelle zum Verständnis von Humboldts Reisewerk und Grundlage zur Aufarbeitung
+            seines wissenschaftlichen Erbes. Die rund 3500 Seiten verbinden Beschreibungen des
+            Reiseverlaufs mit Messergebnissen, literarischen Miniaturen, wissenschaftlichen Essays,
+            Zeichnungen und Skizzen.</p><a class="button" href="reisetagebuecher/index.xql?id=H0018396&amp;l=de">Weitere Informationen</a></div>
                 <div class="grid_4 row1">
                     <h3>Die Russisch-Sibirischen Reisetagebücher</h3>
-                    <p>Die Tagebücher der Russisch-Sibirischen Reise (1829) bestehen aus drei Konvoluten: die »Fragmente des Sibirischen Reise-Journals 1829« sowie zwei Bände mit später angefertigten Messungen zur Geodäsie und zum Erdmagnetismus. Die Aufzeichnung dieser Reise bilden die Grundlage für Humboldts dreibändiges Werk über Zentral-Asien.</p><a class="button" href="reisetagebuecher/index.xql?id=H0018398&amp;l=de">Weitere Informationen</a></div>
+                    <p>Die Tagebücher der Russisch-Sibirischen Reise (1829) bestehen aus drei
+            Konvoluten: die »Fragmente des Sibirischen Reise-Journals 1829« sowie zwei Bände mit
+            später angefertigten Messungen zur Geodäsie und zum Erdmagnetismus. Die Aufzeichnung
+            dieser Reise bilden die Grundlage für Humboldts dreibändiges Werk über
+            Zentral-Asien.</p><a class="button" href="reisetagebuecher/index.xql?id=H0018398&amp;l=de">Weitere Informationen</a></div>
                 <div class="grid_4 row1">
                     <h3>Themenschwerpunkte</h3>
-                    <p>Neben den Tagebüchern ediert das Vorhaben ausgewählte Bestände aus Humboldts Nachlass: Dokumente, Briefe, Notizen, Karten, die in unmittelbarem Zusammenhang mit Humboldts hemisphärischen Reisen stehen. Der erste Schwerpunkt ist dem <a href="themen/biowissenschaften.xql">Themenkomplex Biowissenschaften</a>, insbesondere Humboldts Aufzeichnungen zur Pflanzengeographie, gewidmet (Bearbeitungszeit 2015–2019). Der zweite Schwerpunkt erschließt den <a href="themen/forschungsreisen.xql">Themenkomplex Forschungsreisen</a> (2019–2024).</p><a class="button" href="themen/index.xql?l=de">Thema entdecken</a></div>
+                    <p>Neben den Tagebüchern ediert das Vorhaben ausgewählte Bestände aus
+            Humboldts Nachlass: Dokumente, Briefe, Notizen, Karten, die in unmittelbarem
+            Zusammenhang mit Humboldts hemisphärischen Reisen stehen. Der erste Schwerpunkt ist dem
+                <a href="themen/biowissenschaften.xql">Themenkomplex Biowissenschaften</a>,
+            insbesondere Humboldts Aufzeichnungen zur Pflanzengeographie, gewidmet (Bearbeitungszeit
+            2015–2019). Der zweite Schwerpunkt erschließt den <a href="themen/forschungsreisen.xql">Themenkomplex Forschungsreisen</a> (2019–2024).</p><a class="button" href="themen/index.xql?l=de">Thema entdecken</a></div>
                 <hr class="clear">
                 <div class="grid_4 row1">
                     <h3>Das Vorhaben</h3>
-                    <p>Die Hauptaufgabe des auf 18 Jahre projektierten Akademienvorhabens besteht in der vollständigen Herausgabe der Humboldt'schen Manuskripte zum Themenkomplex Reisen an der Schnittstelle von Kultur- und Naturwissenschaften. Sie bilden nicht nur die lebenslange Grundlage für die Redaktion der Reiseberichte, sondern wurden ebenso für die Entfaltung des gesamten 29-bändigen Amerikanischen Reisewerkes sowie zur Arbeit an <i>Asie centrale</i> (1843) oder am <i>Kosmos</i> (1845-1862) herangezogen.<br><a class="button" href="http://www.bbaw.de/forschung/avh-r/uebersicht ">Zum Vorhaben</a></p>
+                    <p>Die Hauptaufgabe des auf 18 Jahre projektierten Akademienvorhabens
+            besteht in der vollständigen Herausgabe der Humboldt'schen Manuskripte zum Themenkomplex
+            Reisen an der Schnittstelle von Kultur- und Naturwissenschaften. Sie bilden nicht nur
+            die lebenslange Grundlage für die Redaktion der Reiseberichte, sondern wurden ebenso für
+            die Entfaltung des gesamten 29-bändigen Amerikanischen Reisewerkes sowie zur Arbeit an
+                <i>Asie centrale</i> (1843) oder am <i>Kosmos</i> (1845-1862) herangezogen.<br><a class="button" href="http://www.bbaw.de/forschung/avh-r/uebersicht ">Zum Vorhaben</a></p>
                 </div>
                 <div class="grid_8 row1" id="edp">
                     <h3>edition humboldt print</h3>
-                    <p>Seit 2020 veröffentlicht das Vorhaben die Ergebnisse seiner Arbeit <br>auch in der Reihe <a href="https://www.springer.com/series/16345">edition humboldt print</a> (J. B. Metzler/Springer Nature).</p>
-                    <p><a href="https://link.springer.com/book/10.1007/978-3-662-64274-0"><img src="https://edition-humboldt.de/resources/images/edp_bdI.jpg" width="238px" style="margin-right:2.5rem"></a><a href="https://link.springer.com/book/10.1007/978-3-476-04965-0"><img src="https://edition-humboldt.de/resources/images/edp_bdIII.jpg" width="238px"></a></p>
+                    <p>Seit 2020 veröffentlicht das Vorhaben die Ergebnisse seiner Arbeit
+            <br>auch in der Reihe <a href="https://www.springer.com/series/16345">edition humboldt
+                print</a> (J. B. Metzler/Springer Nature).</p>
+                    <p><a href="https://link.springer.com/book/10.1007/978-3-662-64274-0"><img src="https://edition-humboldt.de/resources/images/edp_bdI.jpg" width="175px" style="margin-right:1.5rem"></a><a href="https://link.springer.com/book/10.1007/978-3-476-04965-0"><img src="https://edition-humboldt.de/resources/images/edp_bdIII.jpg" width="175px" style="margin-right:1.5rem"></a><a href="https://link.springer.com/book/9783662722756"><img src="https://edition-humboldt.de/resources/images/ehp_II-1.jpg" width="175px"></a></p>
                 </div>
                 <hr class="clear">
                 <div class="grid_8">
-                    <p class="bildnachweis">Hintergrundbild: Tafel XLII, Vue du Cayambe, in: Humboldt, Alexander von ([1810-]1813): <i>Vues des Cordillères et monumens des peuples indigènes de l'Amérique</i>. Paris: Schoell. (Quelle: Wellcome Library, London)</p>
+                    <p class="bildnachweis">Hintergrundbild: Tafel XLII, Vue du Cayambe, in: Humboldt, Alexander von
+            ([1810-]1813): <i>Vues des Cordillères et monumens des peuples indigènes de
+                l'Amérique</i>. Paris: Schoell. (Quelle: Wellcome Library, London)</p>
                 </div>
             </div>
         </div>
@@ -291,15 +334,22 @@
                 </div>
                 <div class="grid_4">
                     <p class="italic">
-            edition humboldt digital ist eine Publikation des Akademienvorhabens »Alexander von Humboldt auf Reisen – Wissenschaft aus der Bewegung« der Berlin-Brandenburgischen Akademie der Wissenschaften.</p><br>
+            <i>edition humboldt digital</i> ist eine Publikation des <a href="https://www.bbaw.de/forschung/avh-r">Akademienvorhabens »Alexander von
+                Humboldt auf Reisen – Wissenschaft aus der Bewegung«</a> der
+            Berlin-Brandenburgischen Akademie der Wissenschaften.</p><br>
                     <p><a href="https://edition-humboldt.de/impressum.xql?l=de">Impressum &amp; Datenschutz</a></p><br>
-                    <p><a href="https://edition-humboldt.de/about/index.xql?id=H0020382&amp;l=de#section3">Version 11 (04.06.2025)</a></p>
+                    <p><a href="https://edition-humboldt.de/about/index.xql?id=H0020382&amp;l=de#section3">Version 12 (09.06.2026)</a></p>
                 </div>
                 <div class="grid_5">
-                    <p class="italic">Das Akademienvorhaben »Alexander von Humboldt auf Reisen – Wissenschaft aus der Bewegung« ist Teil des von Bund und Ländern geförderten Akademienprogramms, das der Erhaltung, Sicherung und Vergegenwärtigung unseres kulturellen Erbes dient. Koordiniert wird das Programm von der Union der Deutschen Akademien der Wissenschaften.</p>
+                    <p class="italic">Das Akademienvorhaben »Alexander von Humboldt auf Reisen – Wissenschaft
+            aus der Bewegung« ist Teil des von Bund und Ländern geförderten <a href="https://www.akademienunion.de/forschung/akademienprogramm/">Akademienprogramms</a>, das der Erhaltung, Sicherung und Vergegenwärtigung unseres
+            kulturellen Erbes dient. Koordiniert wird das Programm von der <a href="https://www.akademienunion.de/akademienunion/ueber-uns/">Union der Deutschen
+                Akademien der Wissenschaften</a>.</p>
                 </div>
                 <div class="grid_4"><a href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://edition-humboldt.de/resources/images/cc-by-sa.png" width="110"></a>
-                    <p><br>Alle Texte und TEI-XML-Daten dieser Website können – soweit nicht anders vermerkt – unter den Bedingungen der Creative Commons-Lizenz CC BY-SA 4.0 nachgenutzt werden.</p>
+                    <p><br>Alle Texte und TEI-XML-Daten dieser Website können – soweit nicht anders
+            vermerkt – unter den Bedingungen der <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons-Lizenz CC
+                BY-SA 4.0</a> nachgenutzt werden.</p>
                     <p><br><a href="https://github.com/telota/edition-humboldt-digital"><img src="https://edition-humboldt.de/resources/images/github_logo_light_32px.png" width="20"> Daten-Download ehd</a></p>
                 </div>
                 <div class="grid_3"><a href="https://www.bbaw.de"><img style="width: 180px;" src="https://edition-humboldt.de/resources/images/bbaw_logo.svg" title="Berlin-Brandeburgische Akademie der Wissenschaften" alt="Das Logo der Berlin-Brandenburgischen Akademie der Wissenschaften zeigt den Schriftzug neben einem Adler vor einem Sternenhimmel"></a><br><br><br><a href="https://www.akademienunion.de"><img style="width: 180px;" src="https://edition-humboldt.de/resources/images/akademienunion_logo.png" title="Akademienunion" alt="Das Logo der Akademienunion zeigt den Schriftzug und zwei übereinandergelegte Quadrate"></a></div>

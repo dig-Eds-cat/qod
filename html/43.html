@@ -38,15 +38,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WLMRHJJ');
 /* End Google Tag Manager */
-/* facebook */
-(function(d, s, id) {
-  var js, fjs = d.getElementsByTagName(s)[0];
-  if (d.getElementById(id)) return;
-  js = d.createElement(s); js.id = id;
-  js.src = "//connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v2.5&appId=1735181336713570";
-  fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));
-/* end facebook */
+/* upgrade any consent-gated media embeds now that consent is granted */
+window.dispatchEvent(new CustomEvent('media-embed-consent-granted'));
 } // end darwinCookieScripts
 
 </script>
@@ -155,7 +148,8 @@ try {
 document.documentElement.className += " js";
 //</script>
 <link href="/sites/all/themes/custom_css/darwin.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/><!-- moved to darwin_search init, to avoid error with map undefined
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link rel="stylesheet" href="/sites/all/modules/media-embed/mediaEmbed/mediaEmbed.min.css"/><!-- moved to darwin_search init, to avoid error with map undefined
                     script src="/sites/all/themes/custom_js/remodal/remodal.js"-->
 <link href="/sites/all/themes/custom_js/remodal/remodal.css" rel="stylesheet"/>
 <link href="/sites/all/themes/custom_js/remodal/remodal-default-theme.css" rel="stylesheet"/><!--
@@ -181,9 +175,6 @@ document.documentElement.className += " js";
                     vertical-align: text-top;
                     }
                 </style></head><body class="html front not-logged-in no-sidebars page-node campl-theme-4 SI-node">
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLMRHJJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> <!--  End Google Tag Manager (noscript) -->
-<div id="fb-root"></div>
 <!--
 [if lt IE 7]>
 <div class="lt-ie9 lt-ie8 lt-ie7">
@@ -1337,7 +1328,7 @@ document.documentElement.className += " js";
 <div class="field field-name-body field-type-text-with-summary field-label-hidden">
 <div class="field-items">
 <div class="field-item even" property="content:encoded">
-<p class="rtecenter"><iframe allowfullscreen="allowfullscreen" frameborder="0" height="360" mozallowfullscreen="" src="https://player.vimeo.com/video/316587632?dnt=1" webkitallowfullscreen="" width="640"></iframe></p>
+<p class="rtecenter"><media-embed service="vimeo" itemid="316587632"></media-embed></p>
 <p>For the 163rd anniversary of the publication of <em>Origin,</em> we've added a new page to our <a href="darwins-works-letters">Works in letters</a> section on <a href="/letters/darwins-works-letters/cross-and-self-fertilisation">Cross and self fertilisation</a>. These complement our existing pages on the <a href="/letters/darwins-works-letters/origin-big-book">'big book' before <em>Origin</em></a>, <a href="/letters/darwins-works-letters/origin"><em>Origin</em> itself</a>, the subsequent <a href="/letters/darwins-works-letters/rewriting-origin-later-editions">editions of <em>Origin</em></a>, <a href="/letters/darwins-works-letters/orchids">Orchids</a>, <a href="/letters/darwins-works-letters/climbing-plants"><em>Climbing plants</em></a>, <a href="/letters/darwins-works-letters/life-erasmus-darwin">Life of Erasmus Darwin</a>, <a href="journal-researches"><em>Journal of researches</em></a><em>, <a href="living-and-fossil-cirripedia">Living and fossil cirripedia</a></em>, <a href="/letters/darwins-works-letters/forms-flowers"><em>Forms of flowers</em></a>, <a href="/letters/darwins-works-letters/movement-plants">Movement in Plants</a>, <em><a href="descent">Descent of man</a></em>, <em><a href="expression">Expression of emotions</a></em>, and <em><a href="insectivorous-plants-0">Insectivorous plants</a></em> (accompanied by this song with lyrics based on Darwin's letters).</p>
 </div>
 </div>
@@ -1548,23 +1539,6 @@ document.documentElement.className += " js";
 </table>
 </div>
 </div>
-</div>
-</div>
-<div id="block-block-40" class="block block-block campl-content-container">
-<div>
-<p><a class="twitter-timeline" data-chrome="" data-height="500" data-widget-id="694267160961617924" href="https://twitter.com/MyDearDarwin">Tweets by @MyDearDarwin</a></p>
-
-<script>
-
-!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");
-
-</script>
-<p></p>
-</div>
-</div>
-<div id="block-block-41" class="block block-block campl-content-container">
-<div>
-<div class="fb-page" data-href="https://www.facebook.com/Darwin-Correspondence-Project-155674001137324/?fref=ts" data-tabs="timeline" data-width="500" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false"></div>
 </div>
 </div>
 </div>
@@ -1896,4 +1870,6 @@ jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":
 </script>
 <script type="text/javascript" src="/sites/default/files/cpn/block-57.js?sh7yfi"></script>
 <script type="text/javascript" src="/sites/default/files/cpn/block-56.js?sh7yfi"></script>
+<script src="/sites/all/modules/media-embed/mediaEmbed/mediaEmbed.min.js"></script>
+<script>window.configureMediaEmbedConsentCookie('cookieconsent_status', 'allow');</script>
 <script src="/sites/all/themes/custom_js/SI-custom.js?sh7yfi"></script></body></html>

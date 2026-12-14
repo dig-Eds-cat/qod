@@ -1,8 +1,447 @@
-<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>403 Forbidden</title>
-</head><body>
-<h1>Forbidden</h1>
-<p>You don't have permission to access /
-on this server.</p>
-</body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, user-scalable=yes"><meta name="description" content="Corpus of Ioannes Dantiscus' Correspondence"><link rel="shortcut icon" type="image/x-icon" href="/exist/apps/dantiscus-correspondence/resources/images/favicon.ico"><link rel="shortcut icon" type="image/png" href="/exist/apps/dantiscus-correspondence/resources/images/favicon-16.png" sizes="16x16"><link rel="shortcut icon" type="image/png" href="/exist/apps/dantiscus-correspondence/resources/images/favicon-24.png" sizes="24x24"><link rel="shortcut icon" type="image/png" href="/exist/apps/dantiscus-correspondence/resources/images/favicon-32.png" sizes="32x32"><link rel="shortcut icon" type="image/png" href="/exist/apps/dantiscus-correspondence/resources/images/favicon-64.png" sizes="64x64"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css"><link rel="stylesheet" href="/exist/apps/dantiscus-correspondence/resources/css/pico-components.css"><link rel="stylesheet" href="/exist/apps/dantiscus-correspondence/resources/css/jinks-theme.css"><link rel="stylesheet" href="/exist/apps/dantiscus-correspondence/resources/css/modern-theme.css"><link rel="stylesheet" href="/exist/apps/dantiscus-correspondence/resources/css/custom.css"><style>
+            :root {
+                --jinks-layout-before-width: min(30vw, 356px);
+                --jinks-layout-after-width: min(40vw, 506px);
+            }</style><link rel="stylesheet" href="resources/css/timeline.css"><style>
+        .custom-nav hgroup {
+            
+            color: var(--odd-highlight-color);
+            font-family: var(--jinks-heading-font-family);
+            font-size: var(--jinks-h1-font-size);
+            margin-bottom: 1rem;
+            margin-top: 0;
+        }</style><title>Corpus of Ioannes Dantiscus' Correspondence</title><script type="module" src="https://cdn.jsdelivr.net/npm/@teipublisher/pb-components@3.6.8/dist/pb-components-bundle.js"></script><script src="resources/scripts/timeline.js"></script></head><body data-theme="light" class=""><pb-dialog id="downloadDialog"><h2 slot="title"><pb-i18n key="dialogs.generatingFile">Generating file ...</pb-i18n></h2><p><pb-i18n key="dialogs.downloadMessage"></pb-i18n></p><button slot="footer" autofocus rel="prev" aria-label="Close"><pb-i18n key="dialogs.close">Close</pb-i18n></button></pb-dialog><pb-page endpoint="/exist/apps/dantiscus-correspondence" app-root="/exist/apps/dantiscus-correspondence" api-version="1.0.0" supported-languages="en" locales="resources/i18n/{{ns}}/{{lng}}.json" locale-fallback-ns="app registers edition-navigation" unresolved="unresolved" url-template="" url-ignore="selectors,odd" class="fixed-layout" require-language="require-language" theme="resources/css/components.css"><header class="page-header"><div><nav class="menubar"><ul><li class="logo"><a href="/exist/apps/dantiscus-correspondence"></a></li><li class="hidden-mobile"><a href="/exist/apps/dantiscus-correspondence/browse.html"><pb-i18n key="menu.Start">Start</pb-i18n></a></li><li class="hidden-mobile"><a href="/exist/apps/dantiscus-correspondence/people"><pb-i18n key="menu.people">people</pb-i18n></a></li><li class="hidden-mobile"><a href="/exist/apps/dantiscus-correspondence/places"><pb-i18n key="menu.places">places</pb-i18n></a></li><li><details class="dropdown"><summary><pb-i18n key="menu.dantiscus">dantiscus</pb-i18n></summary><ul><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-why"><pb-i18n key="menu.dantiscus-why">dantiscus-why</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-dates"><pb-i18n key="menu.dantiscus-dates">dantiscus-dates</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-bio"><pb-i18n key="menu.dantiscus-bio">dantiscus-bio</pb-i18n></a></li></ul></details></li><li class="hidden-mobile"><a href="/exist/apps/dantiscus-correspondence/about-correspondence"><pb-i18n key="menu.about">about</pb-i18n></a></li><li><details class="dropdown"><summary><pb-i18n key="menu.abbreviations">abbreviations</pb-i18n></summary><ul><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-archives"><pb-i18n key="menu.abbreviations-archives">abbreviations-archives</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-bibliography"><pb-i18n key="menu.abbreviations-bibliography">abbreviations-bibliography</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-other"><pb-i18n key="menu.abbreviations-other">abbreviations-other</pb-i18n></a></li></ul></details></li><li class="hidden-mobile"><details class="dropdown"><summary><pb-i18n key="menu.download.title">Download</pb-i18n></summary><ul><li><pb-edit-xml src="document1" data-i18n="[title]menu.download.view-tei" title="view-tei">
+                            Edit XML
+                        </pb-edit-xml></li><li><a href="/exist/apps/dantiscus-correspondence/api/document/about-correspondence" title="download-tei" target="_blank">
+                            View XML
+                        </a></li><li><a href="/exist/apps/dantiscus-correspondence/print/about-correspondence?odd=dantiscus" target="_blank">Print CSS</a></li><li><pb-download type="epub" src="document1" dialog="downloadDialog">
+                            ePUB
+                        </pb-download></li></ul></details></li><li class="hidden-mobile"><pb-restricted group="tei"><details class="dropdown"><summary><pb-i18n key="menu.admin.title">Admin</pb-i18n></summary><ul><li><a href="/exist/apps/dantiscus-correspondence/odd-editor.html?odd=teipublisher.odd" target="_blank"><pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: teipublisher.odd</a></li><li><a href="/exist/apps/dantiscus-correspondence/odd-editor.html?odd=dantiscus.odd" target="_blank"><pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: dantiscus.odd</a></li><li><a href="/exist/apps/dantiscus-correspondence/api.html" target="_blank">API Documentation</a></li><li><a href="https://cdn.tei-publisher.com/" target="_blank">Webcomponents API</a></li><li><pb-download url="api/apps/download" dialog="downloadDialog"><pb-i18n key="appgen.xar-download">Download App as .xar</pb-i18n></pb-download></li></ul></details></pb-restricted></li></ul><ul><li class="hidden-mobile"><pb-search action="/exist/apps/dantiscus-correspondence/search.html" value="" redirect="redirect"></pb-search></li><li class="hidden-mobile"><pb-login id="login" group="tei"></pb-login></li><li class="mobile trigger"><button data-toggle=".mobile.menubar"><svg class="icon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="32" d="M80 160h352M80 256h352M80 352h352"></path></svg></button></li></ul></nav></div><div class="mobile menubar hidden"><nav><ul><li><pb-search action="/exist/apps/dantiscus-correspondence/search.html" value="" redirect="redirect"></pb-search></li></ul><ul><li><pb-login id="login" group="tei"></pb-login></li></ul></nav><aside><nav><ul><li><a href="/exist/apps/dantiscus-correspondence/browse.html"><pb-i18n key="menu.Start">Start</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/people"><pb-i18n key="menu.people">people</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/places"><pb-i18n key="menu.places">places</pb-i18n></a></li><li><details class="dropdown"><summary><pb-i18n key="menu.dantiscus">dantiscus</pb-i18n></summary><ul><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-why"><pb-i18n key="menu.dantiscus-why">dantiscus-why</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-dates"><pb-i18n key="menu.dantiscus-dates">dantiscus-dates</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/dantiscus-bio"><pb-i18n key="menu.dantiscus-bio">dantiscus-bio</pb-i18n></a></li></ul></details></li><li><a href="/exist/apps/dantiscus-correspondence/about-correspondence"><pb-i18n key="menu.about">about</pb-i18n></a></li><li><details class="dropdown"><summary><pb-i18n key="menu.abbreviations">abbreviations</pb-i18n></summary><ul><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-archives"><pb-i18n key="menu.abbreviations-archives">abbreviations-archives</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-bibliography"><pb-i18n key="menu.abbreviations-bibliography">abbreviations-bibliography</pb-i18n></a></li><li><a href="/exist/apps/dantiscus-correspondence/abbreviations-other"><pb-i18n key="menu.abbreviations-other">abbreviations-other</pb-i18n></a></li></ul></details></li><li><pb-edit-xml src="document1" data-i18n="[title]menu.download.view-tei" title="view-tei">
+                            XML
+                        </pb-edit-xml></li><li><a href="/exist/apps/dantiscus-correspondence/print/about-correspondence?odd=dantiscus" target="_new">Print CSS</a></li><li><pb-download type="epub" src="document1" dialog="downloadDialog">
+                            ePUB
+                        </pb-download></li></ul></nav></aside></div></header><nav class="before-top hidden-mobile "><ul></ul><ul><li><a class="aside-toggle" title="Hide" data-toggle=".fixed-layout &gt; .before"><svg width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-left" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M12.5 15a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 1 0v13a.5.5 0 0 1-.5.5M10 8a.5.5 0 0 1-.5.5H3.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L3.707 7.5H9.5a.5.5 0 0 1 .5.5"></path></svg></a></li></ul></nav><aside class="before hidden-mobile "><pb-view src="document1" subscribe="none" view="single" emit="transcription" disable-history="disable-history"><pb-param name="mode" value="toc"></pb-param><pb-param name="mode-sub" value="toc-odd"></pb-param></pb-view></aside><header class="content-top"><nav class="toolbar"><ul><li><nav aria-label="breadcrumb"><ul><li><span class="tei-teiHeader tei-teiHeader5"><span class="tei-titleStmt tei-titleStmt4"><span class="tei-title tei-title3">Corpus of Ioannes Dantiscus' Correspondence</span></span></span></li></ul></nav></li></ul><ul class="hidden-mobile"><li class="toolbar-navigation"><span role="group" class="light"><pb-navigation emit="transcription" keyboard="left" subscribe="transcription" direction="backward" unit="page" rendition="visible"><svg class="ionicon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M328 112L184 256l144 144"></path></svg><span><pb-i18n key="toolbar.previous"></pb-i18n></span></pb-navigation><pb-navigation emit="transcription" keyboard="right" subscribe="transcription" direction="forward" unit="page" rendition="visible"><span><pb-i18n key="toolbar.next"></pb-i18n></span><svg class="ionicon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M184 112l144 144-144 144"></path></svg></pb-navigation></span></li><li><span role="group" class="light"><pb-zoom emit="transcription" direction="in" icon="icons:zoom-in"></pb-zoom><pb-zoom emit="transcription" direction="out" icon="icons:zoom-out"></pb-zoom></span></li><li><pb-restricted><pb-ajax subscribe="transcription" emit="transcription" url="api/odd" method="post" event="pb-refresh" title="Recompile ODD" data-i18n="[title]menu.admin.recompile"><h3 slot="title"><pb-i18n key="menu.admin.recompile"></pb-i18n></h3><button class="light"><svg class="ionicon" viewBox="0 0 512 512"><path d="M320 146s24.36-12-64-12a160 160 0 10160 160" fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="32"></path><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M256 58l80 80-80 80"></path></svg></button></pb-ajax></pb-restricted></li></ul></nav><pb-progress subscribe="transcription" indeterminate></pb-progress></header><main><!-- Content block --><!-- Basic template for a page with a single document --><div class="center"><pb-view src="document1" column-separator=".tei-cb" append-footnotes="append-footnotes" subscribe="transcription" emit="transcription" direction="ltr"><div data-pb-ssr="0"><div class="content "><div class="tei-text tei-text3">
+    <div class="tei-body tei-body4">
+      <section class="tei-div tei-div6" id="project-information">
+        <h1 class="tei-head tei-head10">Corpus of Ioannes Dantiscus’ Correspondence</h1>
+        <p class="tei-p tei-p3"><span class="tei-hi tei-hi1 italic">The <span class="tei-hi tei-hi1 bold">Corpus of Ioannes Dantiscus’ Correspondence</span> is
+            a reduced version of the <span class="tei-hi tei-hi1 bold">Corpus of Ioannes Dantiscus’ Texts &amp;
+              Correspondence</span>, which is currently temporarily unavailable. It contains
+            exclusively Dantiscus’ correspondence and is being developed using the <span class="tei-hi tei-hi1 bold">TEI Publisher</span>.<a id="fnref_1_5_2_2_5_1_9" class="note tei-note tei-note8" rel="footnote" href="#fn_1_5_2_2_5_1_9">1</a></span></p>
+        <div class="tei-div tei-div7" id="authors">
+          <h2 class="tei-head tei-head10">Authors</h2>
+          <p class="tei-p tei-p3">
+            <a href="https://fontes.al.uw.edu.pl/exist/apps/fontes/index.html#team" class="tei-ref tei-ref6" target="">Anna
+              Skolimowska</a> (director of the project) and <a href="https://fontes.al.uw.edu.pl/exist/apps/fontes/index.html#team" class="tei-ref tei-ref6" target="">Magdalena
+              Turska</a> with collaboration of <a href="https://fontes.al.uw.edu.pl/exist/apps/fontes/index.html#team" class="tei-ref tei-ref6" target="">Katarzyna
+              Jasińska-Zdun</a>
+          </p>
+        </div>
+        <div class="tei-div tei-div7" id="manuscript-transcription">
+          <h2 class="tei-head tei-head10">Manuscript transcription</h2>
+          <p class="tei-p tei-p3">Tatiana Abukhouskaya, Dagmar Bronner, Marijke De Wit, Patrick Fiska, Angelina Gerus,
+            Joanna Gutek, Justyna Jadachowska, Katarzyna Jasińska-Zdun, Konrad Kokoszkiewicz, Paul
+            Martin Langner, Manuela Mayer, Tomasz Ososiński, Hanna Paulouskaya, Paulina Pludra-Żuk,
+            Patryk Sapała, Giulia Simonini, Anna Skolimowska, Alicja Sumowska, Marcin Sumowski,
+            Katarzyna Tomaszuk, Isabella Żołędziowska</p>
+        </div>
+        <div class="tei-div tei-div7" id="text-encoding-credits">
+          <h2 class="tei-head tei-head10">Text encoding</h2>
+          <p class="tei-p tei-p3">Katarzyna Gołąbek, Katarzyna Jasińska-Zdun, Patryk Sapała, Anna Skolimowska, Katarzyna
+            Tomaszuk, Isabella Żołędziowska</p>
+        </div>
+        <div class="tei-div tei-div7" id="microfilm-digitization">
+          <h2 class="tei-head tei-head10">Digitalization of microfilms of primary sources</h2>
+          <p class="tei-p tei-p3">Witold Grzechnik</p>
+        </div>
+        <div class="tei-div tei-div7" id="index-credits">
+          <h2 class="tei-head tei-head10">Indexes</h2>
+          <p class="tei-p tei-p3">The indexes of proper names of persons, places and institutions have been developed
+            with the help of <a href="https://historia.uw.edu.pl/en/personel/marek-a-janicki-2/" class="tei-ref tei-ref6" target="">Marek A. Janicki</a> and <a href="https://fontes.al.uw.edu.pl/exist/apps/fontes/index.html#team" class="tei-ref tei-ref6" target="">Katarzyna
+              Gołąbek</a>
+          </p>
+        </div>
+        <div class="tei-div tei-div7" id="interactive-map">
+          <h2 class="tei-head tei-head10">Interactive map</h2>
+          <p class="tei-p tei-p3">
+            <a href="https://yaskevich.com/" class="tei-ref tei-ref6" target="">Alyaxey Yaskevich</a>
+          </p>
+        </div>
+        <p class="tei-p tei-p3">The authors will be grateful to users for submitting their opinions, critical remarks and
+          any errors noticed.</p>
+        <p class="tei-p tei-p3">The authors wish to thank the owners of the primary sources for the texts for giving
+          their consent to the facsimiles of the sources being presented on the Internet.</p>
+      </section>
+     
+      <section class="tei-div tei-div6" id="introduction">
+        <h1 class="tei-head tei-head10">Introduction</h1>
+        <p class="tei-p tei-p3">The project “Internet publication of Corpus of Ioannes Dantiscus’ Correspondence” is part
+          of the research program <span class="tei-hi tei-hi1 italic">Registration and Publication of the
+            Correspondence of Ioannes Dantiscus (1485–1548)</span>, launched in 1989 at the University
+          of Warsaw. Ioannes Dantiscus’ correspondence forms Central-Eastern Europe’s largest
+          collection of letters (over 6,000 letters, approx. 12,000 source documents) related to the
+          Polish royal court and its partners across the contemporaneous world. It is a unique
+          source of information for researchers of Polish and European Renaissance history,
+          literature, culture and history of ideas. It documents the role of Poland and Polish
+          diplomacy in Renaissance Europe and provides valuable information on the cultural and
+          intellectual elite of the time, who shared a community of spiritual formation defined by
+          Latinity (<span class="tei-hi tei-hi1 italic">Latinitas</span>) and the Christian religion (<span class="tei-hi tei-hi1 italic">Christianitas</span>).</p>
+
+        <p class="tei-p tei-p3">The publication of Dantiscus’ correspondence was suggested many times starting from the
+          18th century, but the huge volume of paleographically diverse manuscript material and its
+          dispersion across the archives and libraries of Europe made such a demand impossible to
+          fulfill. Before the first release of the Corpus of Ioannes Dantiscus’ Correspondence
+          (2010), ca. 30% of the letters had already been published in various printed editions (the
+          most important being <span class="tei-hi tei-hi1 italic">Acta Tomiciana</span>, <span class="tei-hi tei-hi1 italic">Stanislai
+            Hosii Epistulae</span>, <span class="tei-hi tei-hi1 italic">Herzog Albrecht von Preussen und das Bistum
+            Ermland</span>) and as annexes to scholarly studies. Some of these editions present only
+          summaries or translations of the source texts, while some, especially older ones, are of
+          no great value as academic editions. The fragmentary and dispersed nature of these
+          publications means it is necessary to gather and systematize the information about them in
+          an inventory of the entire correspondence. This kind of inventory is a prelude,
+          well-tested in European editing, to the publication of collections of Renaissance
+          correspondence (e.g. the inventory of Justus Lipsius’ correspondence or the publication of
+          Philip Melanchthon’s correspondence registers).</p>
+      </section>
+      <section class="tei-div tei-div6" id="detailed-information">
+        <h1 class="tei-head tei-head10">Detailed information about the project</h1>
+        <div class="tei-div tei-div7" id="text-encoding">
+          <h2 class="tei-head tei-head10">Text encoding in TEI standard</h2>
+          <p class="tei-p tei-p3">In the work on the Internet edition of the <span class="tei-hi tei-hi1 italic">Corpus of Ioannes
+              Dantiscus’ Correspondence</span>, an advanced method of text encoding according to the
+            TEI standard has been used. It enables various levels of information regarding the
+            contents and structure of the letters to be recorded in human-readable textual form and
+            facilitates the processing, exchange and migration of data. The TEI-encoded texts are
+            published using the open-source <span class="tei-hi tei-hi1 bold">TEI Publisher</span> software, which
+            provides a framework for transforming TEI/XML data into a searchable and accessible web
+            publication. The research team working on the project adapted the TEI standard to the
+            specific needs of editing and publishing early modern correspondence.</p>
+        </div>
+        <div class="tei-div tei-div7" id="content">
+          <h2 class="tei-head tei-head10">Content</h2>
+          <p class="tei-p tei-p3">The Corpus of Ioannes Dantiscus’ Correspondence contains inventory data on the entirety
+            of Dantiscus’ correspondence, including the sender, addressee, incipit, dating,
+            information on the original source and information on publication in print. The Corpus
+            also contains transcriptions of letters, which are successively added to the collection.
+            In future, all the letters will be available in full-text version.</p>
+          <p class="tei-p tei-p3">To avoid further delay in achieving the main purpose of the Internet edition, namely
+            making available a searchable text of Dantiscus’ correspondence, we have decided to
+            publish materials finished in terms of editing (critical apparatus) even if they have
+            yet to receive a complete commentary and indexes. The commentary and indexes are being
+            added on an ongoing basis.</p>
+        </div>
+        <div class="tei-div tei-div7" id="arrangement-of-texts">
+          <h2 class="tei-head tei-head10">Arrangement of the texts</h2>
+          <p class="tei-p tei-p3">All the letters in the Corpus and all the sources for the letters have been assigned
+            identification numbers.</p>
+          <p class="tei-p tei-p3">Numbers starting with IDL refer to letters from Dantiscus’ correspondence.</p>
+          <p class="tei-p tei-p3">The default arrangement of the letters is chronological. Undated letters are listed
+            last. Letters with approximate dating are arranged according to the <span class="tei-hi tei-hi1 italic">terminus ante quem</span>.</p>
+          <p class="tei-p tei-p3">Letters whose primary source includes more than one page of manuscript or early printed
+            book have been divided according to the division in the primary source.</p>
+        </div>
+        <div class="tei-div tei-div7" id="graphic-form-of-text">
+          <h2 class="tei-head tei-head10">Graphic form of text</h2>
+          <div class="tei-div tei-div7" id="latin">
+            <h3 class="tei-head tei-head10">Latin</h3>
+            <p class="tei-p tei-p3">The original graphy of the Latin texts has not been preserved. The orthography has
+              been standardized in accordance with the traditional Central European rules of modern
+              Latin, e.g. the Stuttgart edition of Philipp Melanchthon’s correspondence (<span class="tei-hi tei-hi1 italic">Melanchthons Briefwechsel: Kritische und kommentierte
+                Gesamtausgabe</span>, ed. Heinz Scheible et al., Stuttgart-Bad Cannstatt 1977–).</p>
+            <p class="tei-p tei-p3">Because Latin, contrary to vernacular languages, developed to a very limited extent
+              in the modern era, we decided standardization would be of greater benefit than
+              transliteration of the texts, the main advantage of which is that it documents
+              linguistic trends.</p>
+            <p class="tei-p tei-p3">The decision to apply standardization was dictated by concern for the text’s clarity
+              and searchability, but also by the impossibility of determining the author’s vision of
+              a text’s graphic form in the case of sources that were not fair copies, and in the
+              case of fair copies, the frequent lack of consistent notation.</p>
+            <p class="tei-p tei-p3">We considered introducing a second layer of text into the Corpus, namely a
+              transliteration of the primary source, but abandoned this in the case of Latin letters
+              because it would mean having to revise a large amount of text previously transcribed
+              according to different rules, those initially adopted for the book edition of the
+              series <span class="tei-hi tei-hi1 italic">Corpus Epistularum Ioannis Dantisci</span>. However, to enable
+              users to view the external form of the sources and compare the transcription with the
+              source notation, the Corpus includes facsimiles of the primary sources of the
+              correspondence whose owners agreed to have the sources presented on the Internet.</p>
+            
+              <ul class="tei-list tei-list1">
+                <div class="tei-head tei-head9 list-head">Principles of standardization of Latin texts</div>
+                <li class="tei-item tei-item1"> notation of the phonetic group ti, diphthongs ae and oe, and geminates
+                  according to ancient Latin rules </li>
+                <li class="tei-item tei-item1"> phonetic differentiation between the letter <span class="tei-hi tei-hi1 italic">u</span> (vowel)
+                  and <span class="tei-hi tei-hi1 italic">v</span> (consonant) (e.g. <span class="tei-hi tei-hi1 italic">vitium</span>, <span class="tei-hi tei-hi1 italic">universum</span>) </li>
+                <li class="tei-item tei-item1"> no letter <span class="tei-hi tei-hi1 italic">j</span> (e.g. <span class="tei-hi tei-hi1 italic">Ioannes</span>, <span class="tei-hi tei-hi1 italic">ieiunium</span>, <span class="tei-hi tei-hi1 italic">alii</span>) </li>
+                <li class="tei-item tei-item1"> no usage of <span class="tei-hi tei-hi1 italic">ii</span> or <span class="tei-hi tei-hi1 italic">y</span> to denote a
+                  long <span class="tei-hi tei-hi1 italic">i</span> (e.g. <span class="tei-hi tei-hi1 italic">sincerus</span>, <span class="tei-hi tei-hi1 italic">ocissime</span>) </li>
+                <li class="tei-item tei-item1"> no usage of <span class="tei-hi tei-hi1 italic">ch</span> in place of the ancient <span class="tei-hi tei-hi1 italic">c</span> (e.g. <span class="tei-hi tei-hi1 italic">carus</span>) </li>
+                <li class="tei-item tei-item1"> no usage of <span class="tei-hi tei-hi1 italic">ch</span> in place of the ancient <span class="tei-hi tei-hi1 italic">h</span> (e.g. <span class="tei-hi tei-hi1 italic">mihi</span>, <span class="tei-hi tei-hi1 italic">nihil</span>) </li>
+                <li class="tei-item tei-item1"> reverse assimilation of the end consonants of prefixes in compound verbs </li>
+                <li class="tei-item tei-item1"> keeping the s after the prefix <span class="tei-hi tei-hi1 italic">ex-</span> (e.g. <span class="tei-hi tei-hi1 italic">exspecto</span>) </li>
+                <li class="tei-item tei-item1"> leaving out the aspirate <span class="tei-hi tei-hi1 italic">h</span> in words which were not
+                  aspirated in antiquity (e.g. <span class="tei-hi tei-hi1 italic">abundantia</span>) </li>
+              </ul>
+              <p class="tei-p tei-p3">Proper nouns, mainly place names, that have a generally accepted Latin spelling
+                have also been unified according to the above principles. The graphy was not unified
+                in the following cases:</p>
+              <ul class="tei-list tei-list1">
+                <li class="tei-item tei-item1"> Non-Latin proper nouns are transliterated. </li>
+                <li class="tei-item tei-item1"> Fragments of text in vernacular languages are transliterated. </li>
+              </ul>
+              <p class="tei-p tei-p3">The notation of numbers preserves the differentiation between Roman and Arab
+                numerals. All Roman numerals are written in majuscule.</p>
+              <p class="tei-p tei-p3">All the abbreviations in the Latin letters have been deciphered without additional
+                marking, except for ambiguous or doubtful cases which are deciphered in round
+                brackets ( ); if necessary, extra remarks are included in the critical
+                apparatus.</p>
+              <p class="tei-p tei-p3">In the case of variants occurring in antiquity, the decisions have been arbitrary,
+                based primarily on the usage of a given form in the modern era.</p>
+              <table class="tei-table tei-table1">
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> List of major ancient variants </td>
+                  <td class="tei-cell tei-cell1"> List of major ancient variants </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> form used in the CIDTC </td>
+                  <td class="tei-cell tei-cell1"> variant </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> adolescens </td>
+                  <td class="tei-cell tei-cell1"> adulescens </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> aliquoties </td>
+                  <td class="tei-cell tei-cell1"> aliquotiens </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> carta </td>
+                  <td class="tei-cell tei-cell1"> charta </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> cotidie </td>
+                  <td class="tei-cell tei-cell1"> cottidie, quotidie, quottidie </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> cum </td>
+                  <td class="tei-cell tei-cell1"> quum </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> compounds with -cumque (eg. utcumque, quocumque) </td>
+                  <td class="tei-cell tei-cell1"> -cunque </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> dirigo </td>
+                  <td class="tei-cell tei-cell1"> derigo </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> epistula </td>
+                  <td class="tei-cell tei-cell1"> epistola </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> exilium </td>
+                  <td class="tei-cell tei-cell1"> exsilium </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> harena </td>
+                  <td class="tei-cell tei-cell1"> arena </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> humerus </td>
+                  <td class="tei-cell tei-cell1"> umerus </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> ending -i in ablative (eg. superiori, veteri) </td>
+                  <td class="tei-cell tei-cell1"> ending -e in ablative (eg. superiore, vetere) </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> idcirco </td>
+                  <td class="tei-cell tei-cell1"> iccirco </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> immo </td>
+                  <td class="tei-cell tei-cell1"> imo </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> inclitus </td>
+                  <td class="tei-cell tei-cell1"> inclutus </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> intelligo </td>
+                  <td class="tei-cell tei-cell1"> intellego </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> negligo </td>
+                  <td class="tei-cell tei-cell1"> neglego </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> numquam </td>
+                  <td class="tei-cell tei-cell1"> nunquam </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> oportunitas, oportunus </td>
+                  <td class="tei-cell tei-cell1"> opportunitas, opportunus </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> retuli </td>
+                  <td class="tei-cell tei-cell1"> rettuli </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> strenue </td>
+                  <td class="tei-cell tei-cell1"> strennue </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> tamquam </td>
+                  <td class="tei-cell tei-cell1"> tanquam </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> tempto (and compounds) </td>
+                  <td class="tei-cell tei-cell1"> tento </td>
+                </tr>
+                <tr class="tei-row tei-row2">
+                  <td class="tei-cell tei-cell1"> umquam </td>
+                  <td class="tei-cell tei-cell1"> unquam </td>
+                </tr>
+              </table>
+          </div>
+          <div class="tei-div tei-div7" id="german">
+            <h3 class="tei-head tei-head10">German</h3>
+            <p class="tei-p tei-p3">In the editing of the German letters, transcription with elements of transliteration
+              has been adopted, to enable the Corpus to be used for historical as well as linguistic
+              studies.</p>
+            <p class="tei-p tei-p3">The lemmatization of all the words in the German letters is being considered for the
+              future, with the aim of producing a searchable option for the Corpus.</p>
+            <p class="tei-p tei-p3">The rules of transcription are based on the following publications:</p>
+            <ul class="tei-list tei-list1">
+              <li class="tei-item tei-item1">Johannes SCHULZE, <span class="tei-hi tei-hi1 italic">Richtlinien für die äußere Textgestaltung
+                  bei Herausgabe von Quellen zur neueren deutschen Geschichte</span>, in: <span class="tei-hi tei-hi1 italic">Blätter für deutsche Landesgeschichte</span> 98, 1962, pp. 1–11</li>
+              <li class="tei-item tei-item1">“Empfehlungen zur Edition frühneuzeitlicher Texte”, erarbeitet von der
+                Arbeitsgemeinschaft außeruniversitärer historischer Forschungseinrichtungen, in: <span class="tei-hi tei-hi1 italic">Archiv für Reformationsgeschichte</span> 72, 1981, pp. 299–315</li>
+              <li class="tei-item tei-item1">Bernard BARBICHE, “Conseils pour l’édition des textes de l’époque moderne”, in:
+                  <span class="tei-hi tei-hi1 italic">L’édition des textes anciens XVIe–XVIIIe siècle</span>, B.
+                Barbiche, M. Chatenet (eds.), Paris, 1991</li>
+              <li class="tei-item tei-item1">Dieter HECKMANN, <span class="tei-hi tei-hi1 italic">Entwurf eines Leitfadens zur Edition
+                  deutschsprachiger Quellen (13.–16. Jh.)</span> (25 July 2000; version of 17
+                September 2010).</li>
+            </ul>
+            <p class="tei-p tei-p3">The following universally accepted normalization standards are used in the
+              transcription:</p>
+            <ul class="tei-list tei-list1">
+              <li class="tei-item tei-item1">The allographs <span class="tei-hi tei-hi1 italic">s</span> and <span class="tei-hi tei-hi1 italic">ſ</span> are
+                recorded as <span class="tei-hi tei-hi1 italic">s</span>.</li>
+              <li class="tei-item tei-item1">The letters <span class="tei-hi tei-hi1 italic">u</span> and <span class="tei-hi tei-hi1 italic">v</span> as well as <span class="tei-hi tei-hi1 italic">i</span> and <span class="tei-hi tei-hi1 italic">j</span> are used according to their
+                phonetic value – <span class="tei-hi tei-hi1 italic">u</span> and <span class="tei-hi tei-hi1 italic">i</span> as vowels,
+                  <span class="tei-hi tei-hi1 italic">v</span> and <span class="tei-hi tei-hi1 italic">j</span> as consonants.</li>
+            </ul>
+            <p class="tei-p tei-p3">These rules do not apply to names and proper nouns, which are provided in
+              transliteration.</p>
+            <p class="tei-p tei-p3">Duplicated consonants are given according to the original because of their potential
+              value for linguistic studies. This also applies to double consonants at the start of a
+              word.</p>
+            <p class="tei-p tei-p3">Ligatures have been separated without extra mention.</p>
+            <p class="tei-p tei-p3">Diacritical marks and superscripts over vowels have been left in. A dot over an <span class="tei-hi tei-hi1 italic">i</span> and a hook over a <span class="tei-hi tei-hi1 italic">u</span> is treated as part
+              of the letter and is not marked additionally in the transliteration.</p>
+            <p class="tei-p tei-p3">Words spelled as one or as separate words are recorded according to the modern
+              spelling.</p>
+            <p class="tei-p tei-p3">Capital letters are used at the beginning of sentences, proper nouns and names.</p>
+            <p class="tei-p tei-p3">All abbreviations are explained in brackets. Due to the inconsistency of 16th-century
+              orthography, when different explanations of an abbreviation are possible, the
+              individual habits of the scribe are taken into account. If the source material is
+              insufficient to explain them, rules widely applied at that time and in that community
+              are followed. If there is doubt, all probable explanations are given.</p>
+            <p class="tei-p tei-p3">Obvious omissions, forms that differ from those used in other letters or ones that
+              change a word’s meaning and make it incompatible with the context are considered to be
+              errors of the scribe and have been corrected; such corrections are noted in the
+              critical apparatus (see also: “Brackets”).</p>
+          </div>
+          <div class="tei-div tei-div7" id="other-vernacular-languages">
+            <h3 class="tei-head tei-head10">Other vernacular languages</h3>
+            <p class="tei-p tei-p3">Dantiscus’ correspondence includes, alongside letters in Latin and German, a small
+              number of letters in Spanish, Polish, Italian, Flemish, Czech and French.</p>
+            <p class="tei-p tei-p3">In the case of letters in Spanish, Italian, Flemish, Czech and French, it was decided
+              to use transliteration, whereas in the case of letters in Polish, it was decided to
+              use transcription. All abbreviations are explained in brackets.</p>
+          </div>
+
+          <div class="tei-div tei-div7" id="punctuation">
+            <h3 class="tei-head tei-head10">Punctuation</h3>
+            <p class="tei-p tei-p3">Modern punctuation has been introduced, but in such a way as to prevent conflict with
+              the punctuation of 16th-century source materials. The parentheses and question marks
+              introduced by the author have been preserved. In the German letters, a full stop
+              follows ordinal numbers when expressed with figures.</p>
+            <p class="tei-p tei-p3">In the case of German letters, the original punctuation has been preserved alongside
+              the modern one, but marked with virgules.</p>
+            <p class="tei-p tei-p3">The letters have been divided into paragraphs compatible with the graphic indications
+              observed in the 16th-century sources, as discussed in the chapter on the record of the
+              text.</p>
+            <p class="tei-p tei-p3">Modern usage of capital letters has been introduced. The abundant titles in the
+              letters start with minuscule, except places where the author addresses the receiver in
+              the third person.</p>
+          </div>
+          <div class="tei-div tei-div7" id="brackets">
+            <h3 class="tei-head tei-head10">Brackets</h3>
+            <p class="tei-p tei-p3">Brackets are used in the source text as follows:</p>
+            <ul class="tei-list tei-list1">
+              <li class="tei-item tei-item1"> Ambiguous abbreviations are deciphered in round brackets ( ), which are also
+                used to denote the brackets used by a given letter’s author. </li>
+              <li class="tei-item tei-item1"> The editors have filled in damaged or poorly legible fragments of text in
+                square brackets [ ]. </li>
+              <li class="tei-item tei-item1"> Words and letters that the editors believe should be added are put in brackets
+                &lt; &gt;. </li>
+              <li class="tei-item tei-item1"> Words that the editors believe should be removed from the text are put in
+                braces {}. </li>
+            </ul>
+          </div>
+          <div class="tei-div tei-div7" id="crossed-out-portions">
+            <h3 class="tei-head tei-head10">Crossed-out portions of text</h3>
+            <p class="tei-p tei-p3">In a great many cases the primary source for a letter is a rough draft. This kind of
+              source is characterized by numerous corrections to the text made by its author. As far
+              as possible, such corrections have been recorded. Portions of text crossed out during
+              editing are shown in a strikethrough font, e.g. <span class="tei-del tei-del2"><span class="tei-hi tei-hi1 italic">dominus</span></span>.</p>
+          </div>
+        </div>
+        <div class="tei-div tei-div7" id="commentary">
+          <h2 class="tei-head tei-head10">Commentary</h2>
+          <p class="tei-p tei-p3">The source letters are provided with a critical apparatus, referring mainly to the
+            primary sources and, in justified cases, also to secondary ones. Factual comments and
+              <span class="tei-hi tei-hi1 italic">similia</span> are still in preparation. They are updated
+            continually.</p>
+        </div>
+        <div class="tei-div tei-div7" id="indexes">
+          <h2 class="tei-head tei-head10">Indexes</h2>
+          <p class="tei-p tei-p3"><span class="tei-hi tei-hi1 bold">Indexes are still in preparation. They are updated and improved
+              continually.</span> Information concerning senders, addressees, places of sending and
+            receiving of the letters is being completed.</p>
+
+          <p class="tei-p tei-p3">The indexes list persons, groups, corporations, institutions and places mentioned in
+            the letters, both those that are named directly and those mentioned descriptively (also
+            with a pronoun). The reference is the letter’s identification number starting with <span class="tei-hi tei-hi1 bold">IDL</span>.</p>
+          <p class="tei-p tei-p3">The indexes include source letters and footnotes. The authors and titles of the quoted
+            works and their places of publication have been omitted. The index lists the most
+            important and frequent forms of the given names of persons and places as well as
+            selected contemporary variants of names, referring the reader to the main entry. The
+            names of institutions (except some orders and leagues) are listed under the name of the
+            place, country or state where they operated. Latin variants are in italics.</p>
+          <p class="tei-p tei-p3">The primary form of the name is the one which has traditionally been used by
+            English-language scholars. Hence it has been based primarily on historical and language
+            considerations, and only secondarily on the present-day forms of names based on ethnic
+            and national criteria. The chosen forms are those most widely and frequently used in the
+            period, confirmed in sources and recorded in the historiography of the period. The
+            historical German forms of names of towns that once lay in Royal Prussia and in Ermland
+            (Warmia) are used (except Gdańsk).</p>
+          <p class="tei-p tei-p3">It will be soon possible to obtain the index search results in the form of a
+            concordance showing the source terms indicating a given item surrounded by a larger
+            portion of text (minimum 1 sentence). To this aim, the first occurrence of a given item
+            in each sentence of text is indicated. References to the senders and addressees of the
+            texts have not been marked, except for addresses and signatures and, if there is no
+            address or signature – the allocution.</p>
+        </div>
+      </section>
+    </div>
+  </div><div class="popovers"><pb-popover for="fnref_1_5_2_2_5_1_9" class="footnote">The original Corpus of Ioannes Dantiscus’ Texts &amp;
+            Correspondence was built as a combination of a relational database and
+            transcriptions of the texts encoded in TEI XML files.</pb-popover></div></div></div><div data-pb-ssr-footnotes="0"><div class="footnotes"><dl class="footnote" id="fn_1_5_2_2_5_1_9"><dt class="fn-number">1</dt><dd class="fn-content">The original Corpus of Ioannes Dantiscus’ Texts &amp;
+            Correspondence was built as a combination of a relational database and
+            transcriptions of the texts encoded in TEI XML files.<a class="fn-back" href="#fnref_1_5_2_2_5_1_9">↩</a></dd></dl></div></div></pb-view></div></main><pb-document id="document1" path="about-correspondence" odd="dantiscus" view="single" root-path="/db/apps/dantiscus-data/data" source-view="/exist/apps/eXide/index.html"></pb-document><nav class="after-top hidden-mobile "><ul><li><a class="aside-toggle" title="Hide" data-toggle=".fixed-layout &gt; .after"><svg width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-left" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M12.5 15a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 1 0v13a.5.5 0 0 1-.5.5M10 8a.5.5 0 0 1-.5.5H3.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L3.707 7.5H9.5a.5.5 0 0 1 .5.5"></path></svg></a></li></ul><ul></ul></nav><aside class="after hidden-mobile  after-tabs"></aside><footer class="mobile-footer mobile"><nav><ul><li><a class="aside-toggle mobile" title="Hide" data-toggle=".before"><svg width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-left" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M12.5 15a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 1 0v13a.5.5 0 0 1-.5.5M10 8a.5.5 0 0 1-.5.5H3.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L3.707 7.5H9.5a.5.5 0 0 1 .5.5"></path></svg></a></li></ul><ul><li><pb-navigation emit="transcription" keyboard="left" subscribe="transcription" direction="backward" unit="page" rendition="visible"><svg class="ionicon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M328 112L184 256l144 144"></path></svg></pb-navigation></li><li><pb-navigation emit="transcription" keyboard="right" subscribe="transcription" direction="forward" unit="page" rendition="visible"><svg class="ionicon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M184 112l144 144-144 144"></path></svg></pb-navigation></li></ul></nav></footer></pb-page><div class="splash"></div><script src="/exist/apps/dantiscus-correspondence/resources/scripts/layout.js"></script><script src="/exist/apps/dantiscus-correspondence/resources/scripts/tify-tab-fix.js"></script><script src="/exist/apps/dantiscus-correspondence/resources/scripts/annotation-toggles.js"></script><script src="/exist/apps/dantiscus-correspondence/resources/scripts/toc.js"></script><!-- Statically determine the language for the page, might be overridden once i18n is loaded --><script type="application/json" id="language-default">{
+                "language": "en"
+            }</script></body></html>

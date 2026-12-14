@@ -52,8 +52,14 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.1/css/all.css">
     
-    <script src="https://code.jquery.com/jquery-1.9.1.js"></script>
-    <script src="https://code.jquery.com/jquery-migrate-1.1.0.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"></script>
+    <!-- jquery.history, jquery.ba-hashchange and jquery.scrollTo read $.browser,
+         which jQuery removed in 1.9 (10 November 2026) -->
+    <script>
+      jQuery.browser = jQuery.browser || { msie: false, mozilla: false, opera: false, safari: false, webkit: true, chrome: true, version: "100" };
+    </script>
 <!--    <link rel="stylesheet" href="/_js/jquery.ui-1.11.4//jquery-ui.css">-->
     <script src="/_js/jquery.ui-1.11.4/jquery-ui.min.js"></script>
     <script src="/_js/pagination/jquery.twbsPagination.min.js"></script>
@@ -91,7 +97,7 @@
     <script src="/bootstrap/assets/js/ie10-viewport-bug-workaround.js"></script>
     -->
     <script>
-      jq = jQuery.noConflict(true);
+      jq = jQuery;
     </script>
     <script>
       if (!window.console) console = {log: function() {}};
@@ -100,7 +106,6 @@
     <link rel="stylesheet"
           href="/_js/galleriffic-2.0/css/galleriffic-5.css"
           type="text/css" />
-    <script src="/_js/galleriffic-2.0/js/jquery-1.3.2.js"></script>
     <script src="/_js/galleriffic-2.0/js/jquery.history.js"></script>
     <script src="/_js/galleriffic-2.0/js/jquery.galleriffic.js"></script>
     <script src="/_js/galleriffic-2.0/js/jquery.opacityrollover.js"></script>
@@ -329,11 +334,11 @@
               <div class="container highlight-box" style="width:inherit;">
                 <div class="row">
                   <div class="col-md-4" style="position:relative;height:225px;width:25%;">
-            <a id="showcase" href="/texts/diglib/primary/mss0002"><img
-                                title=""Ad C: Favonium Zephyrinum", transcript in the hand of John Phillipps
+            <a id="showcase" href="/texts/diglib/primary/1753/1/u1"><img
+                                title="<em>Designs by Mr. R. Bentley, for six poems by Mr. T. Gray.</em> London: R. Dodsley, 1753
 "
                                 alt="[Digital Library showcase image]"
-                                src='images/showcase/01.jpeg'/></a>
+                                src='images/showcase/14.jpeg'/></a>
                   </div>
                   <div class="col-md-4" style="width:37%;">
                   <ul style="padding:5px;">
@@ -349,7 +354,7 @@
                             </li>
                             <li><a href="/texts/prose.shtml">Prose Works</a></li>
                             <li><a href="/texts/letters.shtml">Letters</a> (651 pieces of correspondence)</li>
-                            <li><a href="/texts/diglib.shtml">Digital Library</a> (170 editions)</li>
+                            <li><a href="/texts/diglib.shtml">Digital Library</a> (173 editions)</li>
                     </ul>
                   </li>
                   </ul>
@@ -364,7 +369,7 @@
                             <li><a href="/resources/bio.shtml">Biography</a></li>
                             <li><a href="/resources/table.shtml">Chronology</a></li>
                             <li><a href="/resources/glossary.shtml">Glossary</a> (114 entries)</li>
-                            <li><a href="/resources/bib.shtml">Bibliography</a> (607 items)</li>
+                            <li><a href="/resources/bib.shtml">Bibliography</a> (609 items)</li>
                             <li><a href="/resources/gallery.shtml">Gallery</a> (84 images)</li>
                     </ul>
                   </li>
@@ -464,8 +469,8 @@
   var citlink = 'https:\/\/www.thomasgray.org/index.shtml';
   citation += 'Thomas Gray Archive. ';
   citation +='<em>Thomas Gray Archive</em>, '+
-  '15 Apr 2026'+
-  '. Web. 01 Jun 2026. &lt;<a href="'+citlink+'">'+citlink+'</a>&gt;';
+  '13 Oct 2026'+
+  '. Web. 14 Dec 2026. &lt;<a href="'+citlink+'">'+citlink+'</a>&gt;';
 
 </script>
 
@@ -500,7 +505,7 @@
         </nav>
         
         <p class="pull-right small"><em>Last updated: 
-	        15 Apr 2026</em>
+	        13 Oct 2026</em>
           <a id="link-to-top" href="#top" style="display: inline;"><i class="glyphicon glyphicon-circle-arrow-up"></i></a>
         </p>	
       </div>
